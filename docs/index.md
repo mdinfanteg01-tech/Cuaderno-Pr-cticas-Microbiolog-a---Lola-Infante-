@@ -26,14 +26,14 @@ Plantilla digital para documentar, interpretar y comunicar el trabajo práctico 
 > Completa estos datos antes de iniciar el cuaderno. Sustituye cada campo entre corchetes.
 
 | Campo | Registro |
-|---|---|
-| Nombre y apellidos | **[Escribe aquí]** |
-| Grupo | **[Escribe aquí]** |
-| Módulo profesional | **[Escribe aquí]** |
+|---|-Microbiologia--|
+| Nombre y apellidos | **Lola Infante García** |
+| Grupo | **2 LCB]** |
+| Módulo profesional | *Microbiología |
 | Curso académico | **[2026–2027]** |
 | Centro educativo | **[Escribe aquí]** |
-| Profesor/a | **[Escribe aquí]** |
-| Fecha de inicio | **[dd/mm/aaaa]** |
+| Profesor/a | **Antonio Paredes** |
+| Fecha de inicio | **[17/09/2026]** |
 
 ## Cómo utilizar este cuaderno
 
