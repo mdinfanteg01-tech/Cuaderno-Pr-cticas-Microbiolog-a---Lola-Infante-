@@ -149,8 +149,8 @@ No existe una zona especifica, no esta señalizada, preparamos una bandeja de re
 | Elemento | ¿Se utilizó? | Justificación técnica |
 |---|---|---|
 | Bata  | Sí  | Medida general de protección|
-| Guantes | [Sí  |Medida general de protección|
-| Protección ocular o facial | [ No aplicaba] | [Completa] |
+| Guantes | Sí  |Medida general de protección|
+| Protección ocular o facial | [ No aplicaba] | No hay |
 | Higiene de manos | [Antes, después y cada vez que se necesite] |Medidas general de protección |
 | Otra barrera o medida |No | No se dispone |
 
@@ -162,8 +162,8 @@ No existe una zona especifica, no esta señalizada, preparamos una bandeja de re
 |---|---|---|---|
 | Zona y señalización analizadas |  |  No  | Se observa que no hay |
 | Recepción e identificación trazables | No | [Se observa que no existe documentación de registro y trazabilidad de las muestras |  |
-| Derrame contenido y descontaminado | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Residuos procesados y eliminados correctamente | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Derrame contenido y descontaminado | [Completa] | Sí | [Completa] |
+| Residuos procesados y eliminados correctamente | [Completa] | Sí  | [Completa] |
 | Registro y comunicación final | [Completa] | [Sí / No / Parcialmente] | [Completa] |
 
 ### 9.2 Resultado principal de la práctica
@@ -204,8 +204,8 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 ![Simulación del derrame y respuesta inicial](../assets/P01/simulacion_de_derrame_04.jpg)
 
-- **Pie de foto:** [Qué se observa: señalización, contención, absorbente o aplicación del desinfectante]
-- **Medida crítica demostrada:** [Explica qué riesgo se controla]
+- **Pie de foto:**  Se observa derrame de la muestra.
+- **Medida crítica demostrada:** Se recoge rápido la muestra, para no perderla toda, se retira el papel vegetal y se desinfecta bien la bandeja para que no haya riesgo de contaminación ni de la muestra ni del tecnico.
 - **Momento del procedimiento:** [Completa]
 
 ### Imagen 5 — Procesamiento y eliminación correcta de la muestra
