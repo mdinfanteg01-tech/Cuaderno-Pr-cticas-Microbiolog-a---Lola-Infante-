@@ -162,15 +162,15 @@ No existe una zona especifica, no esta señalizada, preparamos una bandeja de re
 |---|---|---|---|
 | Zona y señalización analizadas |  |  No  | Se observa que no hay |
 | Recepción e identificación trazables | No | [Se observa que no existe documentación de registro y trazabilidad de las muestras |  |
-| Derrame contenido y descontaminado | [Completa] | Sí | [Completa] |
-| Residuos procesados y eliminados correctamente | [Completa] | Sí  | [Completa] |
+| Derrame contenido y descontaminado | | Sí |  |
+| Residuos procesados y eliminados correctamente |  | Sí  |  |
 | Registro y comunicación final | [Completa] | [Sí / No / Parcialmente] | [Completa] |
 
 ### 9.2 Resultado principal de la práctica
 
 Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepción, aceptar o aislar una muestra, responder a un derrame, gestionar residuos y documentar una actuación segura.
 
-[Escribe aquí el resultado principal.]
+[He comprobado la identificación y el estado de la muestra en su recepción, valorado si cumple las condiciones necesarias para ser aceptada o si debía ser aislada por algún motivo. También he aplicado las medidas de seguridad correspondientes ante el derrame, utilizando los equipos de protección individual y siguiendo el procedimiento establecido para evitar la contaminación y los riesgos para las personas. He identificado y separado correctamente los residuos generados durante la práctica, depositándolos en los recipientes adecuados. Finalmente, he documentado las actuaciones realizadas, dejando constancia de las incidencias y de las medidas adoptadas. Así demuestro que puedo gestionar una muestra de forma responsable, segura y trazable, desde su recepción hasta la eliminación de los residuos.]
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
