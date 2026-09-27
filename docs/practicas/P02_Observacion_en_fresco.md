@@ -100,13 +100,13 @@ El documento de referencia adjunto aporta dos posibilidades de preparación —d
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra ambiental autorizada / preparación comercial segura / vídeo microscópico / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** [Lola Infante Garcia]
+- **Fecha real de realización:** [24/09/2026]
+- **Grupo:** [ 2º LCB]
+- **Pareja de trabajo, si procede:** [Pareja Alison]
+- **Rol o tarea principal que realizaste:** [Técnico]
+- **Modalidad realmente realizada:** [Muestra ambiental autorizada]
+- **Código o descripción de la muestra/material docente:** 20/09/26 Agua del rio/canal patos]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -114,17 +114,17 @@ El documento de referencia adjunto aporta dos posibilidades de preparación —d
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Material y equipo efectivamente utilizados | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
-| Medidas de seguridad aplicadas | [Completa] |
+| Autorización o modalidad segura de la muestra | [Muestra ambiental autorizada] |
+| Estado del portaobjetos y cubreobjetos | [Correcto] |
+| Material y equipo efectivamente utilizados | [ Papel vegetal, Tarros de centrifuga, Portaobjetos, cubreobjetos, pipeta Pasteur, microscopio óptico ] |
+| Aumento(s) utilizado(s) | [10 x 4 = 40 aumentos para localización inicial de la muestra, 10 x 10 = 100 aumentos observación general y localización de  microorganismos, 40 x 10 = 400 aumentos observación mas detallada de su morfología y movimiento, 100 x 100 = 1000 aumentos, no se utilizo] |
+| Medidas de seguridad aplicadas | [Equipo EPI, bata y guantes.] |
 
 ### 8.2 Hipótesis u observación inicial
 
 Antes de observar, indica qué esperas encontrar o qué características crees que podrían ser relevantes para la muestra. Si trabajaste con material docente o un vídeo, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Espero encontrar en la muestra,  microorganismos , posiblemente bacterias, protozoos y otros microorganismos presentes en este tipo de ambientes. La muestra contendrá microorganismos de diferentes formas y tamaños, algunos de ellos móviles que podrán distinguirse mediante el microscopio optico ]
 
 ## 10. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -132,24 +132,24 @@ Antes de observar, indica qué esperas encontrar o qué características crees q
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Preparación limpia y sin burbujas que impidan la lectura | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Campo observado de forma sistemática | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Movimiento diferenciado de corrientes o artefactos | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Preparación limpia y sin burbujas que impidan la lectura | [Completa] | [Sí  Parcialmente] | [Completa] |
+| Enfoque e iluminación adecuados | [Completa] | [Sí ] | [Completa] |
+| Campo observado de forma sistemática | [Completa] | [Sí ] | [Completa] |
+| Movimiento diferenciado de corrientes o artefactos | [Completa] | [Sí  Parcialmente] | [Completa] |
 
 ### 10.2 Registro de hallazgos
 
 | Campo o elemento observado | Morfología, tamaño relativo y disposición | ¿Se observó movimiento? | Interpretación inicial |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Observación 2] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
-| [Observación 3] | [Completa] | [Sí / No / Dudoso; explica] | [Completa] |
+| [Observación 1] | [Completa] | [Dudoso, con el aumento menor se observa la preparación de forma general ] | 
+| [Observación 2] | [Completa] | [Dudoso;  se aprecian partículas pequeñas, distribuidas de manera irregular] | 
+| [Observación 3] | [Completa] | [Dudoso; con el mayor aumento se deberían observar microorganismos de distintas morfologías, pero no, lo único que aparece son artefactos] |
 
 ### 10.3 Resultado principal
 
 Resume los hallazgos más relevantes y especifica qué resultado procede de observación real, preparación segura, imagen docente o vídeo.
 
-[Escribe aquí el resultado principal.]
+[]
 
 ## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -183,19 +183,19 @@ Resume los hallazgos más relevantes y especifica qué resultado procede de obse
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| [No se ha podido confirmar la presencia de microorganismos en la muestra mediante la preparación del fresco] |  ||  |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
 
-[Escribe aquí tu interpretación técnica.]
+[Durante la observación microscópica de la muestra de agua estancada se observaron principalmente partículas y artefactos, pero no se pudieron identificar microorganismos de forma clara. Estos hallazgos pueden deberse a que la concentración de microorganismos en la muestra era baja, a la distribución de la muestra en el portaobjeto o a la presencia de partículas que dificultaban la observación. ]
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y registrar una muestra en fresco. Explica qué evidencias sostienen tu conclusión y qué limitaciones tuvo la práctica o el material utilizado.
 
-[Escribe aquí tu conclusión.]
+[Por lo tanto los resultados obtenidos no permiten confirmar ni descartar completamente la presencia de microorganismos en el agua estancada. Seria necesario repetir la preparación o utilizar una técnica de tinción adecuada para facilitar su identificación]
 
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -203,35 +203,35 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión durante la preparación influyó más en la calidad de la observación microscópica y cómo comprobaste su efecto?
 
-   [Respuesta del alumnado]
+   [Fue colocar correctamente una pequeña cantidad de muestra en el portaobjetos dejando caer de forma inclinada el cubreobjetos evitando un exceso de agua y la formación de burbujas.]
 
 2. **Interpretación:** ¿Qué indicios utilizaste para decidir si el desplazamiento observado era movilidad propia, una corriente o un artefacto? ¿Qué información adicional necesitarías para afirmarlo con mayor seguridad?
 
-   [Respuesta del alumnado]
+   [No se observo desplazamiento]
 
 3. **Conclusiones:** ¿Cuál de tus evidencias —registro, fotografía o esquema— respalda mejor la conclusión principal? Explica también una limitación de esa evidencia.
 
-   [Respuesta del alumnado]
+   [La evidencia que mejor respalda la conclusión principal es el registro de la observación microscópica, donde se anoto que principalmente se observaron partículas y artefactos, sin poder identificar microorganismos claramente]
 
 4. **Aprendizaje y transferencia:** ¿Qué mejorarías en una próxima observación en fresco y cómo aplicarías ese aprendizaje a una tinción o a otra técnica microscópica?
 
-   [Respuesta del alumnado]
+   [En una próxima observación en fresco mejoraría principalmente la preparación de la muestra, utilizando una cantidad adecuada de agua, evitando burbujas y asegurándome de que el portaobjetos y el cubreobjetos están limpios. También observaría diferentes zonas de la preparación y ajustaría correctamente el enfoque y los aumentos. Este aprendizaje lo aplicaría a una tinción bacteriológica, ya que una preparación correcta y una buena distribución de la muestra son fundamentales para obtener una imagen clara. Además, prestaría especial atención al enfoque y a la iluminación del microscopio para poder distinguir mejor las estructuras y microorganismos.]
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [24/09/2026] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a, CE02.c, CE02.f, CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | [ pareja; Alison] |
 | Modalidad y origen de la muestra o evidencia | [Completa] |
 | Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
-| Controles | [Resume o enlaza al apartado 10.1] |
-| Resultado | [Resume o enlaza al apartado 10.3] |
-| Interpretación | [Resume o enlaza al apartado 13] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
+| Controles | [ apartado 10.1] |
+| Resultado | [apartado 10.3] |
+| Interpretación | [ apartado 13] |
+| Incidencias y acciones correctoras | [ apartado 12] |
+| Ruta de residuos aplicada | [Los materiales cortantes o punzantes se desechan en el contenedor rígido. Además limpiar y desinfectar adecuadamente la superficie de trabajo y el material reutilizable, utilizando los equipos de protección individual establecidos.] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
 ---
