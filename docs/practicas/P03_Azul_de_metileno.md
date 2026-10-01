@@ -118,11 +118,11 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
-| FDS y estado del reactivo | [Completa] |
-| EPI y medidas de seguridad aplicadas | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
+| Autorización o modalidad segura de la muestra | Autorizada |
+| FDS y estado del reactivo | Correcto |
+| EPI y medidas de seguridad aplicadas | Si Bata y guantes|
+| Estado del portaobjetos y cubreobjetos | Bueno|
+| Aumento(s) utilizado(s) |  |
 
 ### 8.2 Hipótesis de comparación
 
