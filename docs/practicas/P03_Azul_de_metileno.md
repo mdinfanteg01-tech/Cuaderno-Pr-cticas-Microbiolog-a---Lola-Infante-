@@ -103,14 +103,14 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra autorizada / preparación docente teñida / imagen o vídeo / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
+- **Nombre y apellidos:** Lola Infante Garcia
+- **Fecha real de realización:** 01/10/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Pareja Alison
+- **Rol o tarea principal que realizaste:** Técnico
+- **Modalidad realmente realizada:** Muestra autorizada 
+- **Código o descripción de la muestra/material docente:** 20/09/26 Agua rio/canal pato
+- **Reactivo utilizado:** azul de metileno
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -237,9 +237,9 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | [01/10/2026] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento |  pareja; Alison |
 | Modalidad y origen de la muestra o evidencia | [Completa] |
 | Reactivo y lote o referencia | [Completa] |
 | Controles | [Resume o enlaza al apartado 10.1] |
