@@ -215,8 +215,8 @@ He comprobado la identificación y el estado de la muestra en su recepción, val
 
 ![Procesamiento y eliminación correcta de la muestra](../assets/P01/procesamiento_y_eliminacion_de_la_muestra_05.jpg)
 
-- **Pie de foto:** [Qué residuo se procesa, en qué recipiente se deposita y qué tratamiento se aplica]
-- **Ruta autorizada:** [Completa según el protocolo del centro]
+- **Pie de foto: Papel vegetal contaminado con la muestra de agua, recogido con papel absorbente,  se deposita en el contenedor de residuos biosanitario especifico y se mantiene cerrado
+- **Ruta autorizada: Según el protocolo del centro.
 - **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
@@ -229,7 +229,7 @@ He comprobado la identificación y el estado de la muestra en su recepción, val
 
 Interpreta los resultados de la práctica. Relaciona el análisis de la zona, la recepción de la muestra, el EPI seleccionado, la respuesta al derrame y el procesamiento de residuos. Justifica tus decisiones con el PNT del centro o, si no existe, con el manual de la OMS enlazado en el apartado 4.
 
-[La practica me ha permitido comprobar la importancia de aplicar correctamente los procedimientos de recepción, manipulación, seguridad, eliminación de residuos y trazabilidad de una muestra. Desde el punto de vista técnico, la muestra debe ser correctamente identificada y conservada, comprobando que el recipiente esté integro y que los datos de recogida sean adecuados antes de aceptarla para su procesamiento. El uso de EPI, especialmente bata y guantes, reduce el riesgo de exposición y contaminación durante la manipulación. La actuación ante el derrame demuestra la capacidad para controlar una incidencia siguiendo unas medidas de seguridad: delimitar la zona, utilizar el material adecuado para la recogida, limpiar y desinfectar y registrar lo sucedido. La correcta separación y eliminación de los residuos evita riesgos y contaminación, mientras que el registro de cada etapa garantiza la trazabilidad, permitiendo conocer qué muestra se ha recibido, cómo se ha manipulado y qué actuaciones se han realizado.]
+La practica me ha permitido comprobar la importancia de aplicar correctamente los procedimientos de recepción, manipulación, seguridad, eliminación de residuos y trazabilidad de una muestra. Desde el punto de vista técnico, la muestra debe ser correctamente identificada y conservada, comprobando que el recipiente esté integro y que los datos de recogida sean adecuados antes de aceptarla para su procesamiento. El uso de EPI, especialmente bata y guantes, reduce el riesgo de exposición y contaminación durante la manipulación. La actuación ante el derrame demuestra la capacidad para controlar una incidencia siguiendo unas medidas de seguridad: delimitar la zona, utilizar el material adecuado para la recogida, limpiar y desinfectar y registrar lo sucedido. La correcta separación y eliminación de los residuos evita riesgos y contaminación, mientras que el registro de cada etapa garantiza la trazabilidad, permitiendo conocer qué muestra se ha recibido, cómo se ha manipulado y qué actuaciones se han realizado.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -270,7 +270,7 @@ Comprobar siempre la identificación de la muestra y preparar los EPI antes de c
 | Resultado |apartado 9.2 |
 | Interpretación |  apartado 12 |
 | Incidencias y acciones correctoras |  apartado 11 |
-| Ruta de residuos aplicada | [Generación- separación en origen- deposito en el contenedor correspondiente- cierre e identificación- retirada y gestión según el protocolo del laboratorio]
-| Estado de entrega | [ / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada |[Generación- separación en origen- deposito en el contenedor correspondiente- cierre e identificación- retirada y gestión según el protocolo del laboratorio
+| Estado de entrega |  / pendiente de revisión / entregado / corregido |
 
 ---
