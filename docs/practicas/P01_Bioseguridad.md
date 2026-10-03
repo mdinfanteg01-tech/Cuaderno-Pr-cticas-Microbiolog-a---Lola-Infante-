@@ -178,6 +178,7 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 ### Imagen 1 — Preparación o selección de EPI
 
+<img width="720" height="413" alt="P01_01_preparacion_o_seleccion_de_EPI" src="https://github.com/user-attachments/assets/c70ee5a1-2a12-4f81-adef-c9a5a506f63c" />
 ![Preparación o selección de EPI](../assets/P01/preparacion_o_seleccion_de_epi_01.jpg)
 
 - **Pie de foto:** [Qué se observa y qué medida preventiva demuestra]
@@ -186,6 +187,7 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 ### Imagen 2 — Recepción correcta de la muestra
 
+<img width="1536" height="2040" alt="P01_02_recepcion_correcta_de_la_muestra" src="https://github.com/user-attachments/assets/543dcaff-467b-44a6-8285-32cee7c1e1fe" />
 ![Recepción correcta de la muestra](../assets/P01/recepcion_correcta_de_la_muestra_02.jpg)
 
 - **Pie de foto:** [Qué se observa: documentación, identificación, integridad, recipiente secundario o zona de recepción]
@@ -194,6 +196,7 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 ### Imagen 3 — Workflow o ciclo habitual de una muestra
 
+<img width="720" height="652" alt="P01_03_workflow_o_ciclo_habitual_de_una_muestra" src="https://github.com/user-attachments/assets/2d3f1aea-f851-4fa8-bd6f-86cc6cbf47a5" />
 ![Workflow o ciclo habitual de una muestra](../assets/P01/workflow_del_ciclo_de_la_muestra_03.jpg)
 
 - **Pie de figura:** [Describe las fases representadas: recepción, identificación, procesamiento, almacenamiento o eliminación]
