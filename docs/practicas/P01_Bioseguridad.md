@@ -122,7 +122,7 @@ Esta práctica convierte la bioseguridad en un desempeño previo obligatorio, no
 - **Nombre y apellidos:** Lola Infante García
 - **Fecha real de realización:** 23/09/2026
 - **Grupo:** 2º LCB
-- **Pareja o equipo, si procede:** Alison
+- **Pareja o equipo, si procede:Pareja/ Alison
 - **Rol o tarea principal que realizaste: Técnico
 - **Modalidad realmente realizada: material real con autorización / actividad documental /
 - **Tipo de muestra o simulante utilizado:** Agua del rio
@@ -170,7 +170,7 @@ No existe una zona especifica, no esta señalizada, preparamos una bandeja de re
 
 Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepción, aceptar o aislar una muestra, responder a un derrame, gestionar residuos y documentar una actuación segura.
 
-[He comprobado la identificación y el estado de la muestra en su recepción, valorado si cumple las condiciones necesarias para ser aceptada o si debía ser aislada por algún motivo. También he aplicado las medidas de seguridad correspondientes ante el derrame, utilizando los equipos de protección individual y siguiendo el procedimiento establecido para evitar la contaminación y los riesgos para las personas. He identificado y separado correctamente los residuos generados durante la práctica, depositándolos en los recipientes adecuados. Finalmente, he documentado las actuaciones realizadas, dejando constancia de las incidencias y de las medidas adoptadas. Así demuestro que puedo gestionar una muestra de forma responsable, segura y trazable, desde su recepción hasta la eliminación de los residuos.]
+He comprobado la identificación y el estado de la muestra en su recepción, valorado si cumple las condiciones necesarias para ser aceptada o si debía ser aislada por algún motivo. También he aplicado las medidas de seguridad correspondientes ante el derrame, utilizando los equipos de protección individual y siguiendo el procedimiento establecido para evitar la contaminación y los riesgos para las personas. He identificado y separado correctamente los residuos generados durante la práctica, depositándolos en los recipientes adecuados. Finalmente, he documentado las actuaciones realizadas, dejando constancia de las incidencias y de las medidas adoptadas. Así demuestro que puedo gestionar una muestra de forma responsable, segura y trazable, desde su recepción hasta la eliminación de los residuos.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -223,7 +223,7 @@ Resume qué demuestran tus evidencias sobre tu capacidad para analizar la recepc
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Derrame de la muestra] | [Posición del tarro al abrirlo] | [Corregir la posición del tarro, recoger y desinfectar la zona] | [ No] |
+| Derrame de la muestra | Posición del tarro al abrirlo| Corregir la posición del tarro, recoger y desinfectar la zona |  No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -235,7 +235,7 @@ Interpreta los resultados de la práctica. Relaciona el análisis de la zona, la
 
 Indica si alcanzaste el objetivo de la práctica y qué evidencias concretas lo demuestran. Menciona también alguna limitación de la simulación o de la actividad realizada.
 
-[La práctica demuestra que la gestión de una muestra de agua no consiste únicamente en realizar el análisis, sino en mantener unas condiciones de seguridad, calidad, identificación y trazabilidad durante todo el procedimiento. ]
+La práctica demuestra que la gestión de una muestra de agua no consiste únicamente en realizar el análisis, sino en mantener unas condiciones de seguridad, calidad, identificación y trazabilidad durante todo el procedimiento. 
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -243,19 +243,19 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué comprobación de la recepción o del derrame consideraste más crítica para evitar una exposición o contaminación, y cómo verificaste que se realizó correctamente?
 
-   [La comprobación que considere mas critica fue verificar el estado y cierre del recipiente durante la recepción, antes de manipular la muestra. Esto permite detectar posibles fugas o contaminación y evitar una exposición accidental. Lo comprobé mediante una inspección visual del recipiente, verificando estuviera correctamente cerrado, integro y correctamente identificado. Además mantuve  los EPI puestos (bata y guantes) durante la manipulación. Cuando se derramo la muestra lo importante fue asegurar que la zona quedara correctamente limpia y desinfectada y que los materiales utilizados se eliminaran como residuos correspondientes, Finalmente, se registró la incidencia para mantener la trazabilidad del procedimiento.]
+La comprobación que considere mas critica fue verificar el estado y cierre del recipiente durante la recepción, antes de manipular la muestra. Esto permite detectar posibles fugas o contaminación y evitar una exposición accidental. Lo comprobé mediante una inspección visual del recipiente, verificando estuviera correctamente cerrado, integro y correctamente identificado. Además mantuve  los EPI puestos (bata y guantes) durante la manipulación. Cuando se derramo la muestra lo importante fue asegurar que la zona quedara correctamente limpia y desinfectada y que los materiales utilizados se eliminaran como residuos correspondientes, Finalmente, se registró la incidencia para mantener la trazabilidad del procedimiento.
 
 2. **Interpretación:** Ante el derrame simulado, ¿qué indicios utilizaste para decidir la contención, la descontaminación y el circuito de residuos? Explica por qué descartaste otras opciones.
 
-   [Utilice el tipo de muestra, la cantidad derramada, la zona afectada y el material que había estado en contacto con ella. Al tratarse de una muestra ambiental, consideré necesario evitar que el liquido se extendiera y limitar el acceso a la zona. Utilicé los EPI y material absorbente adecuado. Después realice la limpieza y desinfección de la superficie siguiendo el procedimiento establecido en el laboratorio. El material absorbente, guantes u otros materiales que hubieran estado en contacto con la muestra los considere residuos potencialmente contaminantes y se depositaron en el recipiente correspondiente.]
+Utilice el tipo de muestra, la cantidad derramada, la zona afectada y el material que había estado en contacto con ella. Al tratarse de una muestra ambiental, consideré necesario evitar que el liquido se extendiera y limitar el acceso a la zona. Utilicé los EPI y material absorbente adecuado. Después realice la limpieza y desinfección de la superficie siguiendo el procedimiento establecido en el laboratorio. El material absorbente, guantes u otros materiales que hubieran estado en contacto con la muestra los considere residuos potencialmente contaminantes y se depositaron en el recipiente correspondiente.
 
 3. **Conclusiones:** ¿Qué evidencia demuestra con mayor claridad que la muestra fue recibida, procesada o eliminada de forma segura y trazable? Justifica la elección.
 
-   [La muestra fue gestionada de forma segura y trazable con  el registro de recepción y seguimiento acompañado de su identificación y etiqueta, es la evidencia mas importante porque permite comprobar qué muestra se recibió, su origen, fecha y hora de recogida, quien la manipulo y que actuaciones se realizaron. Esta evidencia se complementa con las fotografías del uso de los EPI, la actuación ante el derrame y la separación de residuos, que demuestran visualmente que se aplicaron las medidas de seguridad. Por tanto, el registro es la evidencia principal porque aporta trazabilidad documental, mientras que las fotografías sirven como evidencia visual de que el procedimiento se realizo de manera segura. ]
+La muestra fue gestionada de forma segura y trazable con  el registro de recepción y seguimiento acompañado de su identificación y etiqueta, es la evidencia mas importante porque permite comprobar qué muestra se recibió, su origen, fecha y hora de recogida, quien la manipulo y que actuaciones se realizaron. Esta evidencia se complementa con las fotografías del uso de los EPI, la actuación ante el derrame y la separación de residuos, que demuestran visualmente que se aplicaron las medidas de seguridad. Por tanto, el registro es la evidencia principal porque aporta trazabilidad documental, mientras que las fotografías sirven como evidencia visual de que el procedimiento se realizo de manera segura. 
 
 4. **Aprendizaje y transferencia:** ¿Qué hábito concreto aplicarás en las próximas prácticas de microbiología y cómo ayudará a prevenir errores o riesgos reales?
 
-   [Comprobar siempre la identificación de la muestra y preparar los EPI antes de comenzar cualquier manipulación. Este habito me ayudara a prevenir errores como confundir muestras, perder la trazabilidad o contaminar accidentalmente el material. Además, el uso correcto de los EPI reducirá el riesgo de exposición y de contaminación cruzada. También procurare mantener una rutina constante: comprobar- proteger- manipular- eliminar- registrar. Esto permitirá trabajar de forma mas segura, ordenada y fiable.  ]
+Comprobar siempre la identificación de la muestra y preparar los EPI antes de comenzar cualquier manipulación. Este habito me ayudara a prevenir errores como confundir muestras, perder la trazabilidad o contaminar accidentalmente el material. Además, el uso correcto de los EPI reducirá el riesgo de exposición y de contaminación cruzada. También procurare mantener una rutina constante: comprobar- proteger- manipular- eliminar- registrar. Esto permitirá trabajar de forma mas segura, ordenada y fiable.  
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -265,11 +265,11 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Fecha | 23/09/2026 |
 | UD / RA / CE | `UD1 / RA01 / CE01.a–CE01.i` |
 | Agrupamiento |  / pareja / Alison |
-| Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
-| Controles | [ apartado 9] |
-| Resultado | [apartado 9.2] |
-| Interpretación | [ apartado 12] |
-| Incidencias y acciones correctoras | [ apartado 11] |
+| Materiales o lotes relevantes | Bata, guantes, Papel vegetal, bandeja de recepción, tarro con muestra de agua |
+| Controles |  apartado 9 |
+| Resultado |apartado 9.2 |
+| Interpretación |  apartado 12 |
+| Incidencias y acciones correctoras |  apartado 11 |
 | Ruta de residuos aplicada | [Generación- separación en origen- deposito en el contenedor correspondiente- cierre e identificación- retirada y gestión según el protocolo del laboratorio]
 | Estado de entrega | [ / pendiente de revisión / entregado / corregido] |
 
