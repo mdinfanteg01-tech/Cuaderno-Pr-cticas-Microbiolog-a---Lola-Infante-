@@ -122,13 +122,13 @@ El documento adjunto propone una preparación directa y otra tras concentración
 | FDS y estado del reactivo | Correcto |
 | EPI y medidas de seguridad aplicadas | Si Bata y guantes|
 | Estado del portaobjetos y cubreobjetos | Bueno|
-| Aumento(s) utilizado(s) |  |
+| Aumento(s) utilizado(s) | 4x para localizar y centrar la preparación, 10x para observar la muestra de forma general y 40x para observar con mas detalle las estructuras teñidas |
 
 ### 8.2 Hipótesis de comparación
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis.]
+Espero encontrar microorganismos, el azul de metileno permitirá aumentar el contraste de algunas estructuras y facilitar su observación al microscopio.
 
 ## 10. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -136,11 +136,11 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Reactivo correctamente identificado y apto para uso |  | [Sí Apto para su uso ||
+| Preparación sin burbujas o artefactos limitantes | | Sí | |
+| Contraste suficiente para la observación | | Sí  |  |
+| Enfoque e iluminación adecuados |  | Sí  |  |
+| Gestión correcta de residuos y limpieza |  | Sí |  |
 
 ### 10.2 Registro de hallazgos
 
