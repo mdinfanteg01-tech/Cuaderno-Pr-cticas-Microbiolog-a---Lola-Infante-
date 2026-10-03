@@ -217,7 +217,7 @@ He comprobado la identificación y el estado de la muestra en su recepción, val
 
 - **Pie de foto: Papel vegetal contaminado con la muestra de agua, recogido con papel absorbente,  se deposita en el contenedor de residuos biosanitario especifico y se mantiene cerrado
 - **Ruta autorizada: Según el protocolo del centro.
-- **Relación con la trazabilidad:** [Explica qué registro o decisión respalda]
+- **Relación con la trazabilidad:** Identificación que se hizo , quien la manipulo y como y cuando se ha gestionado  la muestra del procedimiento realizado.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
