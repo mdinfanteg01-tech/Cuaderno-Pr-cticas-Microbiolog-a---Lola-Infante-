@@ -161,44 +161,42 @@ Resume los hallazgos más relevantes y especifica qué resultado procede de obse
 <img width="1536" height="2040" alt="P02_02_Proceso_de_preparación" src="https://github.com/user-attachments/assets/bc175e39-a360-4f51-9115-9ad41bb0a294" />
 ![Proceso de preparación](../assets/P02/proceso_de_preparacion_01.jpg)
 
-- **Pie de foto:** [Qué se observa: preparación del material, depósito de la muestra o colocación del cubreobjetos]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja / material docente autorizado]
+- **Pie de foto:**  Preparación del material
+- **Medida de seguridad o calidad que demuestra:** 
+- **Autoría y origen:** Propia / y compartida con tu pareja / material docente autorizado.
 
 ### Imagen 2 — Campo microscópico
 
 ![Campo microscópico](../assets/P02/campo_microscopico_02.jpg)
 
-- **Pie de foto:** [Qué se observa y con qué aumento o configuración]
-- **Elemento señalado:** [Describe la estructura, organismo o artefacto de interés]
-- **Origen de la imagen:** [Observación propia / material docente / vídeo; especifica]
+- **Pie de foto:** Microscopio
+- **Elemento señalado:** No se aprecia nada.
+- **Origen de la imagen:** Observación propia / material docente /
 
 ### Imagen 3 — Resultado interpretado
 
 <img width="1536" height="2040" alt="P02_03_resultado_interpretado" src="https://github.com/user-attachments/assets/11cd8c10-594f-4c0c-87da-d430327ada0c" />
 ![Resultado interpretado](../assets/P02/resultado_interpretado_03.jpg)
 
-- **Pie de foto:** [Qué conclusión técnica apoya]
-- **Relación con la interpretación:** [Explica cómo esta evidencia respalda o limita tu resultado]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** No he podido llegar a una  conclusión técnica por no apreciar a través del microscopio ningún microorganismo,
+- **Relación con la interpretación:**  limita el resultado-
+- **Autoría y origen:** Real
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [No se ha podido confirmar la presencia de microorganismos en la muestra mediante la preparación del fresco] |  ||  |
+| No se ha podido confirmar la presencia de microorganismos en la muestra mediante la preparación del fresco |  ||  |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los hallazgos usando las características observadas, los controles de calidad y las evidencias visuales. Distingue con claridad entre una identificación orientativa, una hipótesis y una conclusión que no puede sostenerse con la información disponible. Explica también si el movimiento observado podría deberse a corrientes, vibración o movimiento browniano.
-
-[Durante la observación microscópica de la muestra de agua estancada se observaron principalmente partículas y artefactos, pero no se pudieron identificar microorganismos de forma clara. Estos hallazgos pueden deberse a que la concentración de microorganismos en la muestra era baja, a la distribución de la muestra en el portaobjeto o a la presencia de partículas que dificultaban la observación. ]
+[Durante la observación microscópica de la muestra de agua estancada se observaron principalmente partículas y artefactos, pero no se pudieron identificar microorganismos de forma clara. Estos hallazgos pueden deberse a que la concentración de microorganismos en la muestra era baja, a la distribución de la muestra en el portaobjeto o a la presencia de partículas que dificultaban la observación. 
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y registrar una muestra en fresco. Explica qué evidencias sostienen tu conclusión y qué limitaciones tuvo la práctica o el material utilizado.
-
-[Por lo tanto los resultados obtenidos no permiten confirmar ni descartar completamente la presencia de microorganismos en el agua estancada. Seria necesario repetir la preparación o utilizar una técnica de tinción adecuada para facilitar su identificación]
+Por lo tanto los resultados obtenidos no permiten confirmar ni descartar completamente la presencia de microorganismos en el agua estancada. Seria necesario repetir la preparación o utilizar una técnica de tinción adecuada para facilitar su identificación
 
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -206,35 +204,35 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión durante la preparación influyó más en la calidad de la observación microscópica y cómo comprobaste su efecto?
 
-   [Fue colocar correctamente una pequeña cantidad de muestra en el portaobjetos dejando caer de forma inclinada el cubreobjetos evitando un exceso de agua y la formación de burbujas.]
+Fue colocar correctamente una pequeña cantidad de muestra en el portaobjetos dejando caer de forma inclinada el cubreobjetos evitando un exceso de agua y la formación de burbujas.
 
 2. **Interpretación:** ¿Qué indicios utilizaste para decidir si el desplazamiento observado era movilidad propia, una corriente o un artefacto? ¿Qué información adicional necesitarías para afirmarlo con mayor seguridad?
 
-   [No se observo desplazamiento]
+No se observo desplazamiento
 
 3. **Conclusiones:** ¿Cuál de tus evidencias —registro, fotografía o esquema— respalda mejor la conclusión principal? Explica también una limitación de esa evidencia.
 
-   [La evidencia que mejor respalda la conclusión principal es el registro de la observación microscópica, donde se anoto que principalmente se observaron partículas y artefactos, sin poder identificar microorganismos claramente]
+La evidencia que mejor respalda la conclusión principal es el registro de la observación microscópica, donde se anoto que principalmente se observaron partículas y artefactos, sin poder identificar microorganismos claramente
 
 4. **Aprendizaje y transferencia:** ¿Qué mejorarías en una próxima observación en fresco y cómo aplicarías ese aprendizaje a una tinción o a otra técnica microscópica?
 
-   [En una próxima observación en fresco mejoraría principalmente la preparación de la muestra, utilizando una cantidad adecuada de agua, evitando burbujas y asegurándome de que el portaobjetos y el cubreobjetos están limpios. También observaría diferentes zonas de la preparación y ajustaría correctamente el enfoque y los aumentos. Este aprendizaje lo aplicaría a una tinción bacteriológica, ya que una preparación correcta y una buena distribución de la muestra son fundamentales para obtener una imagen clara. Además, prestaría especial atención al enfoque y a la iluminación del microscopio para poder distinguir mejor las estructuras y microorganismos.]
+En una próxima observación en fresco mejoraría principalmente la preparación de la muestra, utilizando una cantidad adecuada de agua, evitando burbujas y asegurándome de que el portaobjetos y el cubreobjetos están limpios. También observaría diferentes zonas de la preparación y ajustaría correctamente el enfoque y los aumentos. Este aprendizaje lo aplicaría a una tinción bacteriológica, ya que una preparación correcta y una buena distribución de la muestra son fundamentales para obtener una imagen clara. Además, prestaría especial atención al enfoque y a la iluminación del microscopio para poder distinguir mejor las estructuras y microorganismos.
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [24/09/2026] |
+| Fecha | 24/09/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a, CE02.c, CE02.f, CE02.g` |
-| Agrupamiento | [ pareja; Alison] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Materiales o lotes relevantes | [Completa o escribe “No aplicaba”] |
-| Controles | [ apartado 10.1] |
-| Resultado | [apartado 10.3] |
-| Interpretación | [ apartado 13] |
-| Incidencias y acciones correctoras | [ apartado 12] |
-| Ruta de residuos aplicada | [Los materiales cortantes o punzantes se desechan en el contenedor rígido. Además limpiar y desinfectar adecuadamente la superficie de trabajo y el material reutilizable, utilizando los equipos de protección individual establecidos.] |
+| Agrupamiento |  pareja; Alison |
+| Modalidad y origen de la muestra o evidencia | Agua del rio/canal patos |
+| Materiales o lotes relevantes | “No aplicaba” |
+| Controles | apartado 10.1 |
+| Resultado | apartado 10.3 |
+| Interpretación |  apartado 13 |
+| Incidencias y acciones correctoras |  apartado 12 |
+| Ruta de residuos aplicada | Los materiales cortantes o punzantes se desechan en el contenedor rígido. Además limpiar y desinfectar adecuadamente la superficie de trabajo y el material reutilizable, utilizando los equipos de protección individual establecidos. |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
 
 ---
