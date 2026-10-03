@@ -157,6 +157,8 @@ Resume los hallazgos más relevantes y especifica qué resultado procede de obse
 
 ### Imagen 1 — Proceso de preparación
 
+<img width="1536" height="2040" alt="P02_01_Proceso_de_preparación" src="https://github.com/user-attachments/assets/1b6dbbde-f7f1-42bf-be1f-625e0adf38d1" />
+<img width="1536" height="2040" alt="P02_02_Proceso_de_preparación" src="https://github.com/user-attachments/assets/bc175e39-a360-4f51-9115-9ad41bb0a294" />
 ![Proceso de preparación](../assets/P02/proceso_de_preparacion_01.jpg)
 
 - **Pie de foto:** [Qué se observa: preparación del material, depósito de la muestra o colocación del cubreobjetos]
@@ -173,6 +175,7 @@ Resume los hallazgos más relevantes y especifica qué resultado procede de obse
 
 ### Imagen 3 — Resultado interpretado
 
+<img width="1536" height="2040" alt="P02_03_resultado_interpretado" src="https://github.com/user-attachments/assets/11cd8c10-594f-4c0c-87da-d430327ada0c" />
 ![Resultado interpretado](../assets/P02/resultado_interpretado_03.jpg)
 
 - **Pie de foto:** [Qué conclusión técnica apoya]
