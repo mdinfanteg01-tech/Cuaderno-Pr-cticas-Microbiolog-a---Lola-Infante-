@@ -172,6 +172,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 ### Imagen 1 — Proceso de tinción
 
+<img width="1536" height="2040" alt="P03_01_proceso_de_tincion" src="https://github.com/user-attachments/assets/a8bba6ed-d6a6-4635-88c5-d3efb704fecc" />
 ![Proceso de tinción](../assets/P03/proceso_de_tincion_01.jpg)
 
 - **Pie de foto:** [Qué se observa: preparación, adición del colorante o colocación del cubreobjetos]
@@ -180,6 +181,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 ### Imagen 2 — Campo microscópico teñido
 
+<img width="1536" height="2040" alt="P03_02_campo_microscopico_teñido" src="https://github.com/user-attachments/assets/2724306d-121e-4411-85ec-800606e833ef" />
 ![Campo microscópico teñido](../assets/P03/campo_microscopico_tenido_02.jpg)
 
 - **Pie de foto:** [Qué se observa y con qué aumento o configuración]
@@ -188,6 +190,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 ### Imagen 3 — Comparación o resultado final
 
+<img width="1536" height="2040" alt="P03_03_comparación_o_resultado_final" src="https://github.com/user-attachments/assets/86bbaea9-6887-4f04-a940-d481bf581d5e" />
 ![Comparación o resultado final](../assets/P03/comparacion_o_resultado_final_03.jpg)
 
 - **Pie de foto:** [Qué diferencia entre P02 y P03 o qué conclusión técnica evidencia]
