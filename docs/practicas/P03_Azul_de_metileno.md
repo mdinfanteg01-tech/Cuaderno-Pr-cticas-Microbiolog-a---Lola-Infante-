@@ -207,13 +207,13 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+Tinción de Gram de muestra de agua de rio, observada a 400x. Se observan microorganismos Gram positivos (violeta), dispuestos en agregados irregulares y racimos, con algunos bacilos aislados o en cadenas cortas. Generos frecuentes en ambientes acuaticos.
 
 ## 15. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar una tinción vital con azul de metileno. Sustenta tu conclusión con evidencias concretas y menciona una limitación de la práctica o del material utilizado.
 
-[Escribe aquí tu conclusión.]
+La preparación,  observación y comparación si se alcanzaron.  La limitación que le veo es la poca especificidad, tiñe también restos celulares, materia organica y detritos, que se pueden confundir con bacterias.
 
 ## 16. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -221,19 +221,20 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué paso de la tinción exigió mayor control para obtener una preparación interpretable y segura, y cómo verificaste que se había realizado correctamente?
 
-   [Respuesta del alumnado]
+   El paso más critico fue la decoloración Gram, creo que no lo hicimos correctamente ya que casi todo salió violeta, no debimos usar bien las medidas de tiempo del decolorante.
 
 2. **Interpretación:** ¿Qué característica pudo observarse mejor tras añadir azul de metileno y qué cambio podría ser consecuencia del colorante, de una burbuja o de un artefacto?
 
-   [Respuesta del alumnado]
+ La característica que mejor se observa es la morfología y la disposición (forma, tamaño y agrupación: cocos, bacilos, racimos, cadenas) El azul de metileno da contraste azul sobre fondo claro, y con buen contraste también se ve algo de estructura interna (zonas mas densas o gránulos
 
 3. **Conclusiones:** A partir de la comparación con P02, ¿en qué situación elegirías una preparación en fresco y en cuál una tinción vital? Justifica tu decisión con tus resultados.
 
-   [Respuesta del alumnado]
+   Preparación en fresco cuando quiero ver los microorganismos vivos y sin alterar, aunque no pudimos ver esos resultados.
+   Tinción de Gram cuando necesito clasificar la pared.
 
-4. **Aprendizaje y transferencia:** ¿Qué medida de seguridad química o de calidad aplicarás de forma sistemática en futuras tinciones, y cómo evitará un error técnico o de interpretación?
+5. **Aprendizaje y transferencia:** ¿Qué medida de seguridad química o de calidad aplicarás de forma sistemática en futuras tinciones, y cómo evitará un error técnico o de interpretación?
 
-   [Respuesta del alumnado]
+   Guantes, bata, los colorantes manchas e irritan. Etiquetar los reactivos con fecha y no mezclar residuos. Desechar colorantes y material contaminado en los contenedores adecuados, y desinfectar la superficie al terminar. Tratar la muestra de agua de rio como potencial patogeno.
 
 ## 17. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -243,13 +244,13 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Fecha | [01/10/2026] |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
 | Agrupamiento |  pareja; Alison |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
+| Modalidad y origen de la muestra o evidencia Agua de rio |
 | Reactivo y lote o referencia | [Completa] |
-| Controles | [Resume o enlaza al apartado 10.1] |
-| Resultado | [Resume o enlaza al apartado 11] |
-| Interpretación | [Resume o enlaza al apartado 14] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 13] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Controles |  apartado 10.1 |
+| Resultado | apartado 11 |
+| Interpretación | apartado 14 |
+| Incidencias y acciones correctoras |  apartado 13 |
+| Ruta de residuos aplicada | Explicada en las medidas de seguridad |
+| Estado de entrega |  / pendiente de revisión / entregado / corregido] |
 
 ---
