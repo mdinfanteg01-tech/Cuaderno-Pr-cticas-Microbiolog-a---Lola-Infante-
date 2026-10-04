@@ -175,18 +175,18 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 <img width="1536" height="2040" alt="P03_01_proceso_de_tincion" src="https://github.com/user-attachments/assets/a8bba6ed-d6a6-4635-88c5-d3efb704fecc" />
 ![Proceso de tinción](../assets/P03/proceso_de_tincion_01.jpg)
 
-- **Pie de foto:** [Qué se observa: preparación, adición del colorante o colocación del cubreobjetos]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu pareja / material docente autorizado]
+- **Pie de foto:**  Preparación, adición del colorante y colocación del cubreobjetos
+- **Medida de seguridad o calidad que demuestra:** Bata y guantes
+- **Autoría y origen:**  / Compartida con tu pareja / 
 
 ### Imagen 2 — Campo microscópico teñido
 
 <img width="1536" height="2040" alt="P03_02_campo_microscopico_teñido" src="https://github.com/user-attachments/assets/2724306d-121e-4411-85ec-800606e833ef" />
 ![Campo microscópico teñido](../assets/P03/campo_microscopico_tenido_02.jpg)
 
-- **Pie de foto:** [Qué se observa y con qué aumento o configuración]
-- **Elemento o contraste señalado:** [Describe el elemento de interés]
-- **Origen de la imagen:** [Observación propia / material docente / vídeo; especifica]
+- **Pie de foto:** En el agregado azul violeta: Bacterias Gram positivas en cúmulos, Bacilos y cocos. Agregado rosa: bacterias Gram negativas, enterobacterias o Pseudomonas, agrupadas en flóculos. Formas curvas tenues del fondo podrían ser bacterias curvas (vidrios o espirilo)
+- **Elemento o contraste señalado:** En este enfoque están apelmazados, así que no se distinguen células individuales.
+- **Origen de la imagen:** Observación propia 
 
 ### Imagen 3 — Comparación o resultado final
 
@@ -194,8 +194,8 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ![Comparación o resultado final](../assets/P03/comparacion_o_resultado_final_03.jpg)
 
 - **Pie de foto:** En esta practica hay mayor contraste, se distinguen, núcleos, membranas y forma celular. La practica en fresco es de menor contraste, las estructuras internas no se distinguen.
-- **Relación con la interpretación:** [Explica cómo esta evidencia respalda o limita tu resultado]
-- **Autoría y origen:** Real
+- **Relación con la interpretación: Se observa agregados irregulares y racimos de células muy pequeñas, con algunos cúmulos más densos. Pueden ser cocos en racimos tipo Staphilococcus o bacilos agrupados.
+- **Autoría y origen:** Real/ agua de rio.
 
 ## 13. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
