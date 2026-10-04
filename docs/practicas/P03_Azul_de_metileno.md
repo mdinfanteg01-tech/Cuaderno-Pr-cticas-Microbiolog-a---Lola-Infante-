@@ -193,15 +193,15 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 <img width="1536" height="2040" alt="P03_03_comparación_o_resultado_final" src="https://github.com/user-attachments/assets/86bbaea9-6887-4f04-a940-d481bf581d5e" />
 ![Comparación o resultado final](../assets/P03/comparacion_o_resultado_final_03.jpg)
 
-- **Pie de foto:** [Qué diferencia entre P02 y P03 o qué conclusión técnica evidencia]
+- **Pie de foto:** En esta practica hay mayor contraste, se distinguen, núcleos, membranas y forma celular. La practica en fresco es de menor contraste, las estructuras internas no se distinguen.
 - **Relación con la interpretación:** [Explica cómo esta evidencia respalda o limita tu resultado]
-- **Autoría y origen:** [Completa]
+- **Autoría y origen:** Real
 
 ## 13. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+|  “No se detectaron incidencias”
 
 ## 14. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
