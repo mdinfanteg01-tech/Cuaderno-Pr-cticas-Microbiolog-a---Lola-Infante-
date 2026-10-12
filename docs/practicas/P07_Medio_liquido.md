@@ -139,7 +139,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | Urbanos o asimilables a los urbanos /  / |
+| No aplica | Urbanos o asimilables a los urbanos /  / |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -161,7 +161,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Archivo previsto:** `../assets/P07/pesada_o_preparacion_de_los_componentes_01.jpg`
 
-![Pesada del BHI deshidratado](../assets/P07/pesada_o_preparacion_de_los_componentes_01.jpg)
+![Pesada del BHI deshidratado](../assets/<img width="1536" height="2040" alt="P07 pesada_ preparacion de los componentes 01" src="https://github.com/user-attachments/assets/6c1d01f5-fdd1-475b-8822-261620546948" />)
 
 *Figura 1. Masa pesada y envase del BHI; documenta la dosis y el lote sin mostrar datos personales.*
 
@@ -172,7 +172,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Archivo previsto:** `../assets/P07/disolucion_homogeneizacion_o_dispensacion_02.jpg`
 
-![Disolución del lote de 50 mL](../assets/P07/disolucion_homogeneizacion_o_dispensacion_02.jpg)
+![Disolución del lote de 50 mL](../assets/<img width="1600" height="1200" alt="P07 disolución_homogenización o dispersión 02" src="https://github.com/user-attachments/assets/6b33cb15-57f7-4f4e-853d-e9a2b0af8195" />)
 
 *Figura 2. Preparación del BHI con agua destilada; indica cómo se midió el volumen y el aspecto de la disolución.*
 
@@ -181,9 +181,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 3 — Dispensación de 8 mL y seis tubos identificados
 
-- **Archivo previsto:** `../assets/P07/dispensacion_seis_tubos_04.jpg`
+- **Archivo previsto:** `../assets/<img width="1600" height="1200" alt="P07 dispensación seis tubos 04" src="https://github.com/user-attachments/assets/1bf94907-9960-4880-8f75-70ed27a17fec" />
 
-![Dispensación de 8 mL y seis tubos identificados](../assets/P07/dispensacion_seis_tubos_04.jpg)
+![Dispensación de 8 mL y seis tubos identificados](../assets/<img width="1536" height="2040" alt="P07 dispensación seis tubos 04 (2)" src="https://github.com/user-attachments/assets/424885db-6c5a-473e-a334-b55f9b0f1457" />)
 
 *Figura 3. Medida de una alícuota y conjunto de seis tubos antes del autoclave; indica el volumen dispensado.*
 
@@ -194,7 +194,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Archivo previsto:** `../assets/P07/acondicionamiento_autoclave_05.jpg`
 
-![Acondicionamiento y registro del ciclo](../assets/P07/acondicionamiento_autoclave_05.jpg)
+![Acondicionamiento y registro del ciclo](../assets/<img width="1536" height="2040" alt="P07 acondicionamiento _autoclave_ 05" src="https://github.com/user-attachments/assets/db6290f9-7e0d-42ce-8aeb-cbda59c09a6c" />)
 
 *Figura 4. Soporte, cierres o registro del ciclo autorizado; identifica si realizaste u observaste esta fase.*
 
@@ -205,7 +205,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 - **Archivo previsto:** `../assets/P07/medio_final_etiquetado_o_control_de_calidad_03.jpg`
 
-![Caldo BHI final y estado de control](../assets/P07/medio_final_etiquetado_o_control_de_calidad_03.jpg)
+![Caldo BHI final y estado de control](../assets/<img width="1600" height="1200" alt="P07medio final etiquetado o control de calibrado" src="https://github.com/user-attachments/assets/0fab6dd3-45d1-40f7-bc94-f53a19200284" />)
 
 *Figura 5. Tubos de BHI tras el enfriamiento; describe aspecto, integridad y controles realizados o pendientes.*
 
