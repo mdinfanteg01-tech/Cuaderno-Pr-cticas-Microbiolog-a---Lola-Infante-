@@ -165,8 +165,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 1. Masa pesada y envase del BHI; documenta la dosis y el lote sin mostrar datos personales.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
+- **Pie del alumnado:** Pesamos y observamos  que  la pesada se realiza correctamente.
+- **Autoría y modalidad:** Propia, compartida con el grupo. 
 
 ### Imagen 2 — Disolución del lote de 50 mL
 
@@ -176,8 +176,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 2. Preparación del BHI con agua destilada; indica cómo se midió el volumen y el aspecto de la disolución.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
+- **Pie del alumnado:**  Disolvemos el polvo en agua, calentando ligeramente hasta homogenizar.
+- **Autoría y modalidad:** Propia, compartida con el grupo.
 
 ### Imagen 3 — Dispensación de 8 mL y seis tubos identificados
 
@@ -187,8 +187,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 3. Medida de una alícuota y conjunto de seis tubos antes del autoclave; indica el volumen dispensado.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
+- **Pie del alumnado:** Distribuimos 8 ml en cada tubo de ensayo de la disolución homogenizada.
+- **Autoría y modalidad:** Propia y compartida con el grupo.
 
 ### Imagen 4 — Acondicionamiento y registro del ciclo
 
@@ -198,8 +198,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 4. Soporte, cierres o registro del ciclo autorizado; identifica si realizaste u observaste esta fase.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
+- **Pie del alumnado:** Esterilización en autoclave a 121ªC durante 20 minutos.
+- **Autoría y modalidad:** Propia y compartida con el grupo.
 
 ### Imagen 5 — Caldo BHI final y estado de control
 
@@ -209,8 +209,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 5. Tubos de BHI tras el enfriamiento; describe aspecto, integridad y controles realizados o pendientes.*
 
-- **Pie del alumnado:** [Describe la observación real y su relación con el resultado.]
-- **Autoría y modalidad:** [Propia / compartida con el grupo / demostración / documental; especifica.]
+- **Pie del alumnado:** Almacenamiento, una vez enfriado se conserva en refrigeración de 4ºC.
+- **Autoría y modalidad:** Propia y compartida con el grupo. 
 
 Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imágenes para documentar una fase no realizada. Sube cada archivo a la ruta indicada y comprueba la vista previa.
 
@@ -224,13 +224,13 @@ Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imág
 
 Interpreta si el lote de BHI cumple la dosis de su ficha, la preparación de 50 mL, la dispensación de seis tubos de 8 mL y los criterios de homogeneidad, acondicionamiento, identificación y esterilización previstos. Explica qué evidencia sostiene esa valoración, qué resultado dejarías como pendiente hasta completar el control de esterilidad y por qué un medio aparentemente correcto no garantiza por sí solo su aptitud para uso posterior.
 
-[Se basa principalmente en la observación visual de los cambios físicos en el tubo  tras el periodo de incubación, si hay turbidez, sedimentos, crecimiento en la superficie del liquido que puede ser tipo de bacterias aerobias estrictas que necesiten oxigeno. Los medios líquidos ofrecen una gran ventaja nutritiva pero no permiten aislar colonias individuales. ]
+Se basa principalmente en la observación visual de los cambios físicos en el tubo  tras el periodo de incubación, si hay turbidez, sedimentos, crecimiento en la superficie del liquido que puede ser tipo de bacterias aerobias estrictas que necesiten oxigeno. Los medios líquidos ofrecen una gran ventaja nutritiva pero no permiten aislar colonias individuales. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿El resultado obtenido y el procedimiento realizado cumplen el objetivo de obtener un medio de cultivo listo para la inoculación y el cultivo de bacterias? Justifica brevemente tu conclusión.
 
-[Escribe aquí tu conclusión.]
+Obtenemos un liquido translucido claro, de color ámbar, libre de cualquier tipo de turbidez. Al salir de la autoclave este medio se encuentra completamente estéril. Esto significa  que está libre de toda forma de vida microbiana, incluyendo esporas bacterianas, lo cual es una condición indispensable antes de proceder a cualquier siembra.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -238,19 +238,22 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué precaución específica tomaste al elegir los tapones o cierres de los tubos antes de introducirlos en el autoclave y qué consecuencias de seguridad habría tenido cerrarlos herméticamente?
 
- Nos aseguramos de que los tapones estuvieran bien cerrados pero al haber dos tipos de tapones, los azules cerraban mejor que los blancos.
+ Nos aseguramos de que los tapones estuvieran bien cerrados, los tapones azules no hay que cerrarlos herméticamente ya que con la presión y el vapor, el tubo de vidrio podría estallar o el tapón saldría disparado violentamente. 
 
 **2. Interpretación:** El procedimiento indica que no se debe añadir corrector de pH, pero que podría exigirse su comprobación. Si tuvieras que medir el pH del BHI reconstituido, ¿en qué momento exacto del procedimiento descrito lo harías y por qué sería un error medirlo *después* de que los tubos salgan del autoclave?
 
-   Lo mediría al finalizar la incubación , porque las bacterias al alimentarse de los nutrientes del caldo, desechan sustancias que alteran el ambiente. Medir el ph al final te dice exactamente que comieron, por ejemplo si fermentaron azucares el ph será acido y si consumieron proteínas será alcalino]
+   Lo mediría al finalizar la incubación , porque las bacterias al alimentarse de los nutrientes del caldo, desechan sustancias que alteran el ambiente. Medir el ph al final te dice exactamente que comieron, por ejemplo si fermentaron azucares el ph será acido y si consumieron proteínas será alcalino.
 
 **3. Conclusiones:** Si dentro de unos días observaras que uno de los tubos almacenados presenta turbidez sin haber sido inoculado por nadie, ¿qué fallo en el procedimiento, material o equipo deducirías que ha ocurrido?
 
-   [Respuesta del alumnado]
+   Podría ser que el proceso de esterilización falló  por falta de presión o temperatura adecuada, tiempo insuficiente, sobrecarga del equipo, mal purgado, no se elimino por completo el aire frio del interior del autoclave antes de cerrar la válvula. Podrían ser fallos en la manipulación, tapones demasiado apretados, retraso al cerrar los tubos o que el tubo perdió su esterilidad durante el almacenamiento.
 
 **4. Aprendizaje y transferencia:** Imagina que en un laboratorio real te piden escalar esta preparación para hacer 150 tubos de 8 mL de BHI. ¿Cómo modificarías tus cálculos iniciales de masa y volumen total (incluyendo un margen de seguridad proporcional)?
 
-   [Respuesta del alumnado]
+  Primero calcularía el volumen neto exacto que se necesita para llenar los tubos, 150 tubos x 8ml = 1200ml (1.2 litros)
+  Para no quedarnos corto sumaría un 10% extra del volumen, 120ml.  Volumen total a preparar 1200ml + 120 = 1320ml (1.32 litros)
+  Usaría una regla de tres 37g es 1L------- x es 1.32L despejo x = 48.84g.
+
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -263,10 +266,10 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
 | Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
 | Componentes, lotes y caducidades relevantes | [Completa] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y conservación | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Controles |  apartado 9.1 |
+| Resultado |  apartado 9 |
+| Interpretación | apartado 12 |
+| Incidencias y acciones correctoras |No ha habido incidencia  apartado 11] |
+| Ruta de residuos y conservación | No procede. Residuos organicos |
+| Estado de entrega | pendiente de revisión / entregado / corregido |
 
