@@ -112,14 +112,14 @@ El protocolo docente adjunto (Práctica 3) propone 125 mL como volumen aproximad
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Equipo de trabajo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio de Microbiología; describe cualquier fase que no hayas realizado personalmente]
-- **Nombre o código del medio preparado:** [Completa]
-- **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
+- **Nombre y apellidos:** Lola Infante Garcia
+- **Fecha real de realización:** 14/10/2026
+- **Grupo:** 2º LCB
+- **Equipo de trabajo, si procede:** Pareja Alison
+- **Rol o tarea principal que realizaste:** Todo el procedimiento
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio de Microbiología
+- **Nombre o código del medio preparado:** Agar nutritivo ISO.
+- **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -135,7 +135,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+|  | Urbanos o asimilables a los urbanos.|
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
