@@ -145,9 +145,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis.] |
-| Configuración de equipos (si procede) | [Identifica balanza, calentamiento/agitación y autoclave; anota solo parámetros reales y el ciclo autorizado. No uses valores del protocolo adjunto sin confirmación local.] |
-| Características del producto o resultado final | [Describe volumen preparado (objetivo: 125 mL), placas obtenidas (referencia: unas seis), aspecto, gelificación, identificación, origen de datos y controles pendientes.] |
+|El agar nutritivo indica 23gr por Litro.    23*0,125/1000= 2,875gr. Masa en gramos de Agar nutritivo para hacer la disolución en 0,125ml de agua | Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis. |
+| Configuración de equipos (si procede) |  Balanza Nahita, calentamiento con microondas agitación y autoclave a 121º en 20 minutos; anota solo parámetros reales y el ciclo autorizado. No uses valores del protocolo adjunto sin confirmación local.] |
+| Características del producto o resultado final |  Volumen preparado  125 mL,  seis placas obtenidas, aspecto, gelificación, identificación, origen de datos y controles pendientes.] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -155,7 +155,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 1 — Pesada y transferencia del medio desecado
 
-![Pesada y transferencia del medio desecado](../assets/P09/pesada_o_preparacion_de_componentes_01.jpg)
+![Pesada y transferencia del medio desecado](../assets/<img width="1200" height="1600" alt="P09 pesada o preparación de componentes01" src="https://github.com/user-attachments/assets/0fd5bb4e-047b-47e7-964f-44b521ac6b74" /><img width="1200" height="1600" alt="P09 pesada o preparación de componentes 01" src="https://github.com/user-attachments/assets/0476a6d3-6298-41b8-a198-fd7e9bf525c7" />
+
 
 - **Pie de foto:** [Qué se observa: lectura de balanza, Agar nutritivo en polvo, vidrio de reloj o transferencia al recipiente]
 - **Dato de trazabilidad o calidad que demuestra:** [Completa]
@@ -163,7 +164,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 2 — Calentamiento del medio tras la mezcla
 
-![Calentamiento del medio tras la mezcla](../assets/P09/calentamiento_del_medio_tras_la_mezcla_02.jpg)
+![Calentamiento del medio tras la mezcla](../assets/P09<img width="1200" height="1600" alt="P09 calentamiento del medio tras la mezcla 02" src="https://github.com/user-attachments/assets/d7414917-5898-434e-97bb-49b81cd134e6" />
 
 - **Pie de foto:** [Recipiente con el medio mezclado durante el calentamiento hasta ebullición]
 - **Control o decisión técnica que demuestra:** [Disolución del agar y desaparición de grumos; indica el equipo utilizado]
@@ -171,7 +172,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 3 — Recipiente dentro del autoclave
 
-![Botella o matraz con el medio en el interior del autoclave](../assets/P09/recipiente_en_el_autoclave_03.jpg)
+![Botella o matraz con el medio en el interior del autoclave](../assets/<img width="1600" height="1200" alt="P09 recipiente en el autoclave 03" src="https://github.com/user-attachments/assets/6d305405-85f1-44a0-9746-f241d6b4da6a" />)
 
 - **Pie de foto:** [Botella o matraz autoclavable con el medio, colocado dentro del autoclave antes del ciclo]
 - **Dato de trazabilidad o seguridad que demuestra:** [Identificación del recipiente y acondicionamiento para esterilización; no fotografíes el equipo abierto durante el ciclo]
@@ -197,7 +198,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+|  “No se detectaron incidencias”| [Completa] | [Completa] | [Sí / No; explica] |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
