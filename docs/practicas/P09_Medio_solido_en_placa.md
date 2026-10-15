@@ -180,7 +180,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 4 — Dispensación aséptica en placas
 
-![Incorporación aséptica del medio esterilizado a las placas](../assets/P09/dispensacion_aseptica_en_placas_04.jpg)
+![Incorporación aséptica del medio esterilizado a las placas](../assets/<img width="900" height="1600" alt=<img width="900" height="1600" alt="P09 dispensación asepticas en placas 04 " src="https://github.com/user-attachments/assets/23d73f19-de49-474f-bc87-2cd75f4abd7e" />en placas 04" src="https://github.com/user-attachments/assets/f888d2ca-ee50-42d4-8107-0a0b44d4b604" />)
 
 - **Pie de foto:** [La imagen debe mostrar cómo se incorpora a las placas el medio tras su esterilización, de manera aséptica]
 - **Zona autorizada y control aplicado:** [Cabina de seguridad biológica o entorno de la llama; explica la técnica aséptica observada]
@@ -188,7 +188,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 ### Imagen 5 — Placas finales etiquetadas o control de calidad
 
-![Placas finales etiquetadas o control de calidad](../assets/P09/placas_finales_etiquetadas_o_control_de_calidad_05.jpg)
+![Placas finales etiquetadas o control de calidad](../assets<img width="1200" height="1600" alt="<img width="1200" height="1600" alt="p09Placas finalmente etiquetadas o control de calidad05" src="https://github.com/user-attachments/assets/49793799-d8af-46dc-9264-4c2ef2781b65" /> o control de calidad05" src="https://github.com/user-attachments/assets/2723104e-d4f7-4fb6-9b90-c39fa82b8ff3" />)
 
 - **Pie de foto:** [Aspecto, grosor, rotulado o control de las placas]
 - **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
