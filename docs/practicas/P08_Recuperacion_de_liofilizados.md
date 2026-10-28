@@ -184,7 +184,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 2 — Material preparado: BHI de P07
 
-![Tubo de caldo BHI preparado en P07 y material dispuesto antes de la práctica](../assets/P08/bhi_p07_y_material_02.jpg)
+![Tubo de caldo BHI preparado en P07 y material dispuesto antes de la práctica](../assets/P<img width="1200" height="1600" alt="P08verificación y trazabilidad01" src="https://github.com/user-attachments/assets/ecdb5120-0500-49a6-ba55-8dc81b52c987" />
 
 - **Pie de foto:** [Tubo de BHI de P07 y material dispuesto antes de abrir la ampolla]
 - **Control de seguridad asociado:** [Verificación previa del medio y del puesto]
@@ -265,9 +265,9 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 28/10/2026 |
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
+| Agrupamiento |  pareja / Alison 
 | Modalidad y origen de la evidencia | [Completa] |
 | Referencia autorizada de protocolo o caso | [Completa] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
