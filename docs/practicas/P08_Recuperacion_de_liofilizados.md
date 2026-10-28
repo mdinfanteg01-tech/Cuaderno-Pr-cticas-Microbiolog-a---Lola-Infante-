@@ -192,7 +192,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 3 — Preparación del área de trabajo
 
-![Área de trabajo y sistema de contención preparados según el protocolo local](../assets/P08/area_de_trabajo_preparada_03.jpg)
+![Área de trabajo y sistema de contención preparados según el protocolo local](../asse<img width="1600" height="1200" alt="P08 area de trabajo preparada 03" src="https://github.com/user-attachments/assets/b6991b83-4c59-4c41-a4f2-e6b7ef67cce8" />
 
 - **Pie de foto:** [Sistema de contención y EPI, sin mostrar manipulación si la fotografía no está autorizada]
 - **Control de seguridad asociado:** [Completa]
@@ -200,7 +200,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 4 — Rehidratación o toma de polvo y cierre secundario
 
-![Material cerrado tras la rehidratación de A o la toma de polvo y cierre secundario de B, si está autorizado](../assets/P08/rehidratacion_o_reserva_04.jpg)
+![Material cerrado tras la rehidratación de A o la toma de polvo y cierre secundario de B, si está autorizado](../ass<img width="1536" height="2040" alt="P08 rehidratación o reserva 04" src="https://github.com/user-attachments/assets/8b89742e-0771-4649-af9d-766d47f12e3e" />)
 
 - **Pie de foto:** [Indica ruta A o B; fotografía solo después de cerrar la operación y sin interrumpir la técnica]
 - **Modalidad y momento:** [Ejecución real / registro docente autorizado]
@@ -208,7 +208,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 5 — Tubo inoculado y entrada a incubación
 
-![Tubo de BHI inoculado, cerrado e identificado sin datos sensibles](../assets/P08/tubo_inoculado_05.jpg)
+![Tubo de BHI inoculado, cerrado e identificado sin datos sensibles](../assets/<img width="1536" height="2040" alt="P08 tubo inoculado05" src="https://github.com/user-attachments/assets/fc6f6d62-7e7b-4e57-a704-0e7651388465" />)
 
 - **Pie de foto:** [Estado del tubo tras transferir la suspensión y antes de incubarlo]
 - **Parámetros de incubación:** [Referencia al registro, sin inventar valores]
