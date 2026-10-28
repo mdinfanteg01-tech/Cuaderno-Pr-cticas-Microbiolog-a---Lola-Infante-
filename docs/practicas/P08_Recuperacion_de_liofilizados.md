@@ -176,7 +176,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 ### Imagen 1 — Verificación previa y trazabilidad
 
-![Verificación previa y trazabilidad de la cepa, sin datos identificables](../assets/P08/verificacion_y_trazabilidad_01.jpg)
+![Verificación previa y trazabilidad de la cepa, sin datos identificables](../assets<img width="1600" height="1200" alt="P08 BHI p07 y material02" src="https://github.com/user-attachments/assets/7da30933-92b2-4386-b84c-847971d90585" />)
 
 - **Pie de foto:** [Verificación de integridad, identificación y registro, sin mostrar códigos sensibles]
 - **Modalidad de la evidencia:** [Ejecución real / demostración parcial]
