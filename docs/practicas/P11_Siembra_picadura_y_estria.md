@@ -1,4 +1,4 @@
----
+<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/863b7183-c177-4559-8ef7-ac187173ee7f" />---
 
 
 
@@ -37,7 +37,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
 | Rol desempeñado | Técnico LCB |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
-| Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
+| Cultivo previo y colonia asignada | Pseudomonas|
 | Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
 
 ---
@@ -93,11 +93,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | [Escribe aquí] |
-| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] | [Escribe aquí] |
-| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | [Escribe aquí] |
+| La sesión se realiza de forma real y supervisada | [ ] | Si|
+| Dispongo de los EPI requeridos y del puesto preparado | [ ] | Si |
+| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | Si |
+| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] |Si|
+| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | Si |
 
 ---
 
@@ -114,7 +114,9 @@ Antes de realizar o revisar la actividad, responde:
 
 > ¿Qué diferencias esperas entre los tres patrones de siembra y qué información adicional necesitarías para interpretar los crecimientos con seguridad?
 
-[Escribe aquí. Relaciona la predicción con las tres trayectorias de siembra.]
+En el Tubo A, Agar inclinado estría, zona de crecimiento sobre la superficie del pico de flauta, espero observar bacterias siguiendo el trazo en zig-zag.
+En el Tubo B, Agar recto en picadura, zona de crecimiento estrictamente a la linea recta de punción. Espero ver las bacterias en a linea.
+En el Tubo C, Agar inclinado en picadura y estría, zona de crecimiento en la linea y en la superficie de pico de flauta. Espero ver bacterias en los dos sitios. 
 
 ---
 
@@ -189,16 +191,16 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo A | Estría en superficie inclinada |
 | Técnica asignada al tubo B | Picadura en tubo recto |
 | Técnica asignada al tubo C | Picadura seguida de estría |
-| Cultivo previo y colonia asignada | [Código autorizado comunicado por el docente] |
+| Cultivo previo y colonia asignada | Pseudomonas |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
 | Controles o comparación docente | [Indica control previsto o «No aplica»] |
-| Límite de lectura indicado para la sesión | [Escribe aquí] |
+| Límite de lectura indicado para la sesión | Entre 18 o 24 horas. |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-[Escribe aquí]
+El mantenernos en un espacio desinfectado por el mechero Bunsen cuando realizamos la siembra. Para que no se produzca contaminación cruzada en los cultivos.
 
 ---
 
@@ -210,13 +212,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Incluye la colonia asignada y tres tubos con medio sólido: A y C inclinados; B recto.] |
+| Instrumental | Papel vegetal, asa de siembra, aguja o hilo de siembra, tubos de ensayos con tapadera, gradillas, marcador indeleble, equipos de protección individual (EPI)  |
+| Equipos | Mechero Bunsen, incubadora bacteriologica.
+| Reactivos/materiales | Pseudomonas, tres tubos con medio sólido: A y C inclinados; B recto.] |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+|Urbanos o asimilables a los urbanos y Biológicos o infecciosos se gestionan separándolos según la normativa. 
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -226,8 +228,8 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
+| Cálculos (si procede) |  |
+| Configuración de equipos (si procede) | [Indica el e |
 | Características del producto o resultado final | [Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Indica controles y limitaciones.] |
 
 ## 10. Evidencias visuales
@@ -236,27 +238,32 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 Incluye fotografías propias de la práctica real solo si su captura está autorizada. Evita mostrar rostros, datos personales o etiquetas de identificación del cultivo. En las lecturas, registra el resultado observado tras la incubación indicada por el docente; no presupongas crecimiento ni atribuyas propiedades no evaluadas.
 
-### Imagen 1 — Cultivo o colonias que se van a sembrar
+### Imagen 1 — Cultivo o colonias que se van a sembrars.
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia asignada, sin datos sensibles.]<br>
+**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia as<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/406f408b-4fb3-4920-856f-1f9df6b03b2a" />
+ignada, sin datos sensible]<br>
 **Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la estría en el agar inclinado.]<br>
+**Evidencia:** [Inserta aquí la fotografía autorizada de la<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/dca4849c-38b8-482d-b09a-6e62dc3089b2" />
+ realización de la estría en el agar inclinado.]<br>
 **Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la picadura en el medio sólido recto.]<br>
+**Evidencia:** [Inserta aquí la fotografía autorizada de la rea<img width="<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/2a436418-7d71-47a8-b222-2cddbfbd7ce4" />
+536" height="2040" alt="image" src="https://github.com/user-attachments/assets/65e25d43-667e-4e29-b7be-337e06b02505" />
+lización de la picadura en el medio sólido recto.]<br>
 **Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
-
-**Evidencia:** [Inserta aquí la fotografía autorizada de la técnica combinada en el agar inclinado.]<br>
+<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/8c5deefa-547f-412a-9cff-edbbd1deb7b1" />
+[Uploading image.png…]()
+o.]<br>
 **Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
@@ -286,7 +293,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | Se mantuvieron las condiciones de asepsia para evitar riesgos.| | [Sí / no / no aplica] | [Escribe aquí] |
 
 ---
 
@@ -300,13 +307,14 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+La evaluación comparativa de los tres sistemas de siembra permite caracterizar el comportamiento fisiológico, respiratorio y metabólico del microorganismo en estudio]
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
 ---
 
 ## 13. Conclusión
+Mientras que la siembra en pico de flauta favorece la propagación aerobia y el estudio morfologico, la punción profunda permite evaluar la movilidad y los requerimientos de oxigeno, y la tecnica combinada posibilita en analisis simultaneo de rutas metabolicas aerobicas y anaerobicas en un mismo medio diferencial. Asimismo, el cumplimiento estricto de los tiempos óptimos de incubación y lectura, junto con la correcta getión y esterilización previa de los residuos biologicos, garantiza tanto la fiabilidad diagnostica de los resultados como la bioseguridad en el laboratorio. 
 
 ### [ALUMNADO · RELLENABLE]
 
