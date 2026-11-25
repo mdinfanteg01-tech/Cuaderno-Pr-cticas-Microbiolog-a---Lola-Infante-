@@ -151,7 +151,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 **Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
 
-![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
+![Preparación del frotis a partir de la colonia didáctica](../assets/<img width="1536" height="2040" alt="WhatsApp Image 2026-11-25 at 13 40 04 (1)" src="https://github.com/user-attachments/assets/86a8a654-a495-4ce9-8fab-f1c23f2e953f" />
+)
 
 **Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
 **Autoría y procedencia:** [Propia / compartida con la pareja]
@@ -160,7 +161,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 **Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
 
-![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
+![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/apli<img width="1536" height="2040" alt="WhatsApp Image 2026-11-25 at 13 40 02" src="https://github.com/user-attachments/assets/6712c6ea-87a8-4ed2-9d8d-2fb8b9c65002" />
+cacion_colorante_y_lugol_03.jpg)
 
 **Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
 **Autoría y procedencia:** [Propia / compartida con la pareja]
@@ -169,7 +171,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 **Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
 
-![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
+![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/<img width="1536" height="2040" alt="WhatsApp Image 2026-11-25 at 13 40 00" src="https://github.com/user-attachments/assets/3e0de911-5f7f-4203-bc25-cf61dd939413" />
+g)
 
 **Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
 **Autoría y procedencia:** [Propia / compartida con la pareja]
@@ -178,16 +181,17 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 **Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
 
-![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
+![Campo microscópico de la preparación teñida a 40x](../assets/<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 14 16 16" src="https://github.com/user-attachments/assets/6fab0f67-a86d-4577-b425-67ec1a630d00" />
+)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Bacilos en cadena, grampositivos.
+**Autoría y procedencia:** Propia y compartida con la pareja
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
 **Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
 
-![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
+![Campo microscópico de la preparación teñida a 100x](../assets
 
 **Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
 **Autoría y procedencia:** [Propia / compartida con la pareja]
