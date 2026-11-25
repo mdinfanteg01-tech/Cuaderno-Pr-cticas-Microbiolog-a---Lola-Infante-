@@ -114,13 +114,13 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | Papel vegetal, Portaobjetos, asa de siembra, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
+| Equipos | Microscopio y objetivo; mechero Bunsen, autorizado|
+| Reactivos/materiales | Colonia de Pseudomonas, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+|Residuos residuales de las tinciones recogidos en bidones específicos| El resto de residuos Urbanos o asimilables a los urbanos y Punzocortantes a contenedor amarillo. Biológicos o infecciosos, protocolos del centro. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,9 +130,9 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | La preparación de la decoloración necesitó cálculos. Para 50cl, 3 partes de alcohol y 1 parte de acetona. 50/4= 12,5. 3x12,5=37,5cl de alcohol y 12,5cl de acetona. Despues del lugol se aplica el decolorante, paso donde se diferencian las Gram positivas (retienen el color violeta) de las Gram negativas (Quedan transparentes).
+| Configuración de equipos (si procede) | Microscopio, objetivos usados 40x y 100x, aceite de inmersión si procede y ajustes relevantes] |
+| Características del producto o resultado final | Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -142,7 +142,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 **Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
 
-![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
+![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colo<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 18 51 23" src="https://github.com/user-attachments/assets/fe94c795-a3a8-4e65-8669-d189c6c33004" />
+nia_didactica_asignada_01.jpg)
 
 **Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
 **Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
