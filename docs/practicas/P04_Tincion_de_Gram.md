@@ -189,7 +189,8 @@ g)
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
-**Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
+**Archivo previsto:** `../assets/P04/campo_microscopico<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 14 16 31 (1)" src="https://github.com/user-attachments/assets/a7eb3f2b-a700-4be8-a109-47d8adc5c65c" />
+_100x_06.jpg`
 
 ![Campo microscópico de la preparación teñida a 100x](../assets
 
