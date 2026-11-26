@@ -1,342 +1,248 @@
----
-title: "P12 — Siembra por agotamiento en placa"
-practice_id: "P12"
-unit: "UD3 — Preparación, siembra y cultivo de muestras microbiológicas"
-learning_outcomes: "RA04 (CE04.a–CE04.e)"
-transversal_learning_outcome: "RA01"
-page_type: "Página de práctica y cuaderno digital del alumnado"
-student_completion: "Individual o por pareja, según la organización del grupo"
-reference_document: "P6_Siembras por agotamiento.pdf"
----
+---# P12 — Cálculo de índices eritrocitarios
 
-# P12 — Siembra por agotamiento en placa
+> **Estado de esta página:** Completa individualmente los bloques **[ALUMNADO · RELLENABLE]**. La modalidad es **DOCUMENTAL_DEFAULT**: cada alumno elige y resuelve una sola tabla de datos ficticios. Los casos no son informes de pacientes ni permiten emitir diagnósticos.
 
 ## 1. Identificación de la práctica
 
-### Datos curriculares
-
-| Elemento | Información |
-| --- | --- |
-| Código y título | P12 — Siembra por agotamiento en placa |
-| Unidad didáctica | UD3 — Preparación, siembra y cultivo de muestras microbiológicas |
-| Resultado de aprendizaje | RA04: realización de operaciones de preparación, siembra y cultivo siguiendo el procedimiento establecido |
-| Criterios vinculados | CE04.a–CE04.e |
-| Resultado transversal | RA01: aplicación de medidas de seguridad, higiene, organización y trazabilidad |
-| Finalidad | Obtener, cuando las condiciones y el material lo permitan, colonias aisladas mediante un agotamiento progresivo del inóculo en una placa. |
-| Evidencia principal | Ejecución aséptica o evidencia equivalente, registro del patrón de agotamiento, descripción de colonias y valoración razonada de la posibilidad de aislamiento. |
-
-### [ALUMNADO · RELLENABLE] Datos de realización
-
-| Campo | Registro del alumnado |
-| --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
-| Fecha de lectura o revisión | [dd/mm/aaaa] |
-| Rol desempeñado | [Operador/a, observador/a, registrador/a u otro] |
-| Modalidad de trabajo | [Ejecución autorizada / demostración docente / simulación / análisis de placa preparada] |
-| Código de la placa o evidencia analizada | [Escribe aquí, sin datos sensibles] |
-
----
+| Campo | Información |
+|---|---|
+| Código y título | `P12 — Cálculo de índices eritrocitarios` |
+| Unidad didáctica | `UD4` |
+| Resultado(s) de aprendizaje | `RA03` |
+| Criterios de evaluación | `CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
+| Agrupamiento | Trabajo individual; se completa una sola tabla por alumno. |
+| Modalidad prevista | Resolución documental de cuatro casos ficticios; cada alumno elige uno. |
+| Estado de ejecución | **DOCUMENTAL_DEFAULT**; no equivale a autorización del centro. |
 
 ## 2. Resumen
 
-En esta práctica practicarás la siembra por agotamiento para conseguir una disminución progresiva de la carga microbiana y favorecer la separación de colonias. Prepararás o analizarás la placa, identificarás las zonas de siembra y registrarás el material, el medio, la modalidad y los controles. Describirás la densidad y el aspecto de las colonias en las zonas inicial, intermedia y final, y valorarás si alguna colonia parece aislada. El resultado esperado es un patrón que permita estudiar la técnica y la lectura, sin confundir una colonia separada con pureza o identificación confirmada. Documentarás imágenes autorizadas, incidencias, cálculos o límites y la prueba posterior que sería necesaria para confirmar el resultado.
+Calcular VCM, HCM, CHCM y RDW-CV en uno de cuatro hemogramas ficticios de serie roja; identificar el patrón de alteración, proponer causas compatibles y separar una interpretación didáctica de un diagnóstico clínico.
 
 ## 3. Finalidad y resultados esperados
 
+Completar los datos y cálculos de un hemograma ficticio de serie roja, clasificar la alteración observada y relacionarla con posibles patologías sin formular un diagnóstico.
 
-La siembra por agotamiento busca distribuir progresivamente el inóculo sobre la superficie de una placa de medio sólido. Cuando el material, el medio y las condiciones de incubación son adecuados, esa distribución puede permitir que aparezcan colonias suficientemente separadas para su descripción y, si procede, para una posterior actividad autorizada de aislamiento o resiembra.
+Al finalizar deberás poder:
 
-La práctica no consiste solo en dibujar estrías. Exige relacionar el patrón de inoculación con la disminución progresiva de la carga depositada, mantener la trazabilidad de la placa y valorar la lectura sin confundir una colonia aislada con una identificación microbiológica.
+- explicar el fundamento de la actividad;
+- seguir el flujo de trabajo permitido para la modalidad asignada;
+- registrar observaciones y evidencias con trazabilidad;
+- distinguir datos observados, simulados e inferencias; y
+- reconocer patrones microcíticos, macrocíticos, normocíticos y de eritrocitosis;
+- relacionar cada patrón con más de una causa posible; y
+- comunicar una conclusión proporcionada a la evidencia y sus límites.
 
-Al finalizar, el alumnado deberá ser capaz de:
+**Ponderación de la evaluación (10 puntos):** esta práctica no requiere imágenes; por ello, la conclusión y las cuatro preguntas valen 3 puntos cada una. Los 4 puntos restantes se distribuyen entre los demás apartados evaluables. Los datos administrativos de identificación, registro y estado de entrega no puntúan.
 
-- explicar la finalidad del agotamiento progresivo en placa;
-- ejecutar, observar o analizar la actividad con la modalidad autorizada;
-- registrar la distribución del crecimiento por zonas o sectores;
-- reconocer si existen colonias potencialmente aisladas y describirlas con lenguaje objetivo; y
-- indicar qué pasos, controles o pruebas posteriores serían necesarios antes de afirmar pureza o identidad.
-
-> **Límite de interpretación.** Una colonia visualmente separada no confirma por sí misma pureza, identificación ni significado clínico. La selección y cualquier manipulación posterior se harán únicamente si están previstas y autorizadas por el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) del centro.
-
-### [ALUMNADO · RELLENABLE] Objetivo personal
-
-Completa antes de empezar:
-
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
-
----
+| Apartado evaluable | Puntos |
+|---|---:|
+| 8.1 Verificación previa | 0,50 |
+| 9.1 Registro y cálculos de una tabla | 2,00 |
+| 11 Incidencias, errores y medidas correctoras | 0,25 |
+| 12 Interpretación técnica | 1,00 |
+| 13 Conclusión | 3,00 |
+| 14 Reflexión profesional: cuatro preguntas | 3,00 (0,75 cada una) |
+| 15 Trazabilidad: campos sustantivos, no administrativos | 0,25 |
+| **Total** | **10,00** |
 
 ## 4. Recursos, seguridad y autorización
 
-### Recursos previstos
+**Recursos previstos:** Una de las cuatro tablas ficticias de esta ficha, calculadora básica si se necesita y material de escritura. No se utilizan muestras, resultados de pacientes, equipos ni reactivos.
 
-| Recurso | Uso previsto |
-| --- | --- |
-| Placas con medio sólido apropiado | Soporte para la actividad autorizada, la demostración o la lectura de un resultado preparado. |
-| Asa o material de inoculación definido por el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) | Instrumental utilizado solo en las condiciones autorizadas. |
-| Cultivo docente autorizado o evidencia docente preparada | Material de partida o fuente de resultados para el análisis. |
-| EPI y recursos de desinfección | Protección personal, organización del puesto y prevención de contaminación. |
-| [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) vigente, controles y sistema de residuos | Referencia de la ejecución, de la lectura y del cierre seguro de la actividad. |
+**Riesgos y límites:** Actividad documental con datos ficticios. Los índices orientan la clasificación del patrón, pero no identifican por sí solos la causa. Los intervalos dependen de edad, sexo, laboratorio y analizador.
 
-### Condiciones de seguridad
-
-- Esta práctica tiene carácter **condicional**: requiere placas, material docente autorizado y circuito local de residuos confirmados.
-- Solo se utilizarán cultivos docentes, controles y condiciones de trabajo autorizados de manera expresa por el centro.
-- La técnica concreta se desarrollará exclusivamente conforme al [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) vigente, sin ampliar ni modificar instrucciones durante la actividad.
-- Se prevendrán aerosoles, contaminación cruzada, contacto accidental y exposición a material biológico mediante técnica aséptica, EPI, desinfección y organización del puesto.
-- Las placas se custodiarán, leerán y eliminarán de acuerdo con la instrucción del centro. No se abrirán, reincubarán ni reutilizarán fuera de lo indicado.
-
-> **Alternativa segura.** Si no se reúnen las condiciones para una ejecución con material biológico, se emplearán placas preparadas, imágenes, demostración docente, simulación o resultados previamente obtenidos. La página debe declarar la modalidad real: analizar una placa o ver una demostración no equivale a haber realizado la siembra.
-
-### [ALUMNADO · RELLENABLE] Comprobación previa
-
-| Verificación | Sí / No / No aplica | Observación o referencia |
-| --- | --- | --- |
-| Conozco la modalidad autorizada de esta sesión | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado la placa, el medio y su código de trazabilidad | [ ] | [Escribe aquí] |
-| Sé qué [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) o instrucción docente debo seguir | [ ] | [Escribe aquí] |
-| Conozco el límite de manipulación y la ruta de residuos | [ ] | [Escribe aquí] |
-
----
+> **Modalidad:** Esta práctica se resuelve con datos ficticios. No se realiza una extracción, análisis de muestra ni validación de resultados clínicos.
 
 ## 5. Fundamento técnico
 
+El hemograma informa recuento eritrocitario, hemoglobina, hematocrito e índices; los analizadores pueden medir o derivar algunos parámetros de forma distinta. En esta actividad se facilitan RBC, Hb, Hct y desviación estándar de los volúmenes eritrocitarios (DE_VCM); el alumno completa VCM, HCM, CHCM y RDW-CV. La DE_VCM es un dato de entrada y no se obtiene de los otros tres índices clásicos.
 
-El agotamiento en placa se basa en una transferencia progresivamente menor de inóculo sobre zonas sucesivas de la superficie del medio. El patrón concreto puede organizarse por sectores u otras disposiciones definidas por el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf), pero su objetivo técnico común es favorecer una disminución gradual de la densidad de crecimiento y facilitar la observación de colonias separadas en zonas posteriores.
+Los resultados calculados son promedios o relaciones matemáticas; no describen la morfología completa ni determinan por sí solos la causa de una alteración.
 
-La lectura debe ser ordenada: primero se comprueba que la placa es trazable y que la evidencia puede utilizarse; después se describe la distribución del crecimiento, la presencia o ausencia de colonias separadas y las características macroscópicas observables. Si se aprecian morfologías distintas, se registra esa heterogeneidad sin asignar especies ni emitir conclusiones diagnósticas.
+## 6. Procedimiento y controles de calidad
 
-La aparición de crecimiento confluyente, escaso o ausente es un resultado que debe interpretarse con cautela. Puede relacionarse con múltiples factores técnicos o biológicos y exige considerar los controles, el medio, la condición de trabajo y las limitaciones declaradas.
+### Procedimiento base
 
-El documento histórico de referencia puede ayudar a reconocer el concepto general del agotamiento, pero no sustituye al [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) actual ni determina el patrón operativo que se aplicará en esta sesión.
-
-### [ALUMNADO · RELLENABLE] Predicción razonada
-
-Antes de realizar o revisar la actividad, responde:
-
-> ¿Cómo esperas que cambie la densidad de crecimiento entre las primeras y las últimas zonas de la placa? ¿Qué indicio observarías para considerar que hay una colonia potencialmente aislada?
-
-[Escribe aquí. Si trabajas con simulación o una placa docente, formula la predicción a partir de esa modalidad.]
-
----
-
-## 6. Flujo de trabajo y criterios de calidad
-
-### Flujo general
-
-1. Confirmar la modalidad de trabajo, la autorización, los EPI y el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) aplicable.
-2. Identificar la placa, el medio, el material de partida o la evidencia docente y los controles previstos.
-3. Realizar la siembra autorizada, observar una demostración, desarrollar una simulación o analizar una placa preparada, según la modalidad asignada.
-4. Mantener la identificación, la custodia y el cierre de la placa conforme al [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf).
-5. Efectuar la lectura o revisión en el momento y en las condiciones indicadas por el centro.
-6. Registrar el aspecto de las zonas iniciales, intermedias y finales, así como las colonias separadas si aparecen.
-7. Documentar incidencias, limitaciones, acciones correctoras y ruta de residuos.
+Elige un caso → identifica las cuatro entradas y sus unidades → completa una tabla → calcula cuatro índices → clasifica el patrón → relaciona causas posibles y límites.
 
 ### Procedimiento específico
 
-**[PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) de referencia:** [SEIMC, procedimiento 1a: procesamiento general de muestras](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf)
+La actividad es exclusivamente documental. Se fija RBC en 10¹²/L, Hb en g/L, Hct en porcentaje y DE_VCM en fL. Como guía de esta actividad, clasifica VCM <80 fL como microcítico, 80–100 fL como normocítico y >100 fL como macrocítico; considera CHCM <300 g/L hipocrómica. Para RDW-CV usa el intervalo didáctico 11,5–15,7 %; los rangos clínicos reales dependen del laboratorio, la población y el analizador. Compara Hb y Hct con el intervalo adulto que facilite el docente.
 
-1. Confirma placa, medio, cultivo docente, asa, EPI, autorización y patrón de agotamiento; etiqueta antes de empezar.
-2. Carga el inóculo con técnica aséptica autorizada, evitando exceso de material y aerosoles.
-3. Inocula sectores sucesivos según el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf), esterilizando o sustituyendo el asa cuando corresponda.
-4. Cierra y custodia la placa conforme al procedimiento; no abras ni reincubes fuera de supervisión.
-5. Observa densidad decreciente y colonias aisladas en zonas posteriores; registra contaminación o crecimiento mixto.
-6. Selecciona una colonia aislada solo si está autorizado; no subcultives por cuenta propia.
-7. Gestiona asa, placa y residuos, limpia el puesto y registra resultado e incidencias.
+1. Lee los cuatro casos y selecciona solo uno; anota su código en el registro individual.
+2. Copia en la tabla elegida los cuatro valores facilitados, conservando sus unidades y decimales.
+3. Completa nombre, definición y fórmula de cada parámetro; indica que DE_VCM es un dato de entrada.
+4. Calcula VCM, HCM y CHCM con RBC, Hb y Hct; conserva las unidades en la sustitución.
+5. Calcula RDW-CV con DE_VCM y VCM; no confundas la desviación estándar con el coeficiente porcentual.
+6. Redondea a una cifra decimal y comprueba la coherencia entre RBC, VCM y Hct, además de las unidades.
+7. Clasifica el patrón y propone causas compatibles; explica qué datos adicionales harían falta para distinguirlas.
 
-### Criterios de calidad del registro
+### Controles de calidad
 
-| Aspecto | Criterio verificable |
-| --- | --- |
-| Modalidad | Queda claro si hubo ejecución, demostración, simulación o análisis de una placa preparada. |
-| Trazabilidad | La placa, medio, material, lectura y controles se registran mediante código o descripción autorizada. |
-| Técnica | Se declara el seguimiento del [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) sin reproducir ni añadir instrucciones operativas no autorizadas. |
-| Agotamiento progresivo | Se describe la evolución de la densidad entre zonas o sectores, sin inventar resultados. |
-| Colonias | Las colonias potencialmente aisladas se describen de forma objetiva y se distinguen de las zonas confluyentes. |
-| Interpretación | La conclusión se limita a la evidencia disponible y expresa las limitaciones. |
-| Seguridad | Se anotan incidencias, acciones adoptadas y ruta de residuos. |
+- Se completa una sola tabla; se respetan las cuatro entradas, las unidades y el redondeo a una cifra decimal.
+- RBC × VCM debe ser coherente con el Hct facilitado, teniendo en cuenta el redondeo.
+- RDW-CV se expresa en porcentaje; DE_VCM se conserva en fL y no se presenta como resultado calculado.
+- Las causas se redactan como posibilidades; los datos ficticios no se presentan como informe ni diagnóstico.
+- Se identifican las limitaciones por ausencia de edad, sexo, reticulocitos, morfología y pruebas etiológicas.
 
----
+### Referencia técnica
+
+- [ADLM, hematología automatizada](https://myadlm.org/science-and-research/clinical-chemistry/clinical-chemistry-trainee-council/pearls-of-laboratory-medicine-in-english/2014/automated-hematology) (consultado el 24/11/2026). Resume parámetros eritrocitarios, relaciones de cálculo y el uso del histograma; los analizadores pueden aplicar metodologías distintas.
+- [Merck Manual Professional, evaluación de la anemia](https://www.merckmanuals.com/professional/hematology/approach-to-the-patient-with-anemia/evaluation-of-anemia) (consultado el 24/11/2026). Referencia para clasificar índices microcíticos, macrocíticos y normocíticos, y para relacionarlos con causas posibles; no permite diagnosticar con este caso aislado.
+- [Merck Manual Professional, eritrocitosis secundaria](https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis) (consultado el 24/11/2026). Resume causas secundarias y diferencia la necesidad de investigar eritrocitosis primaria, secundaria o relativa.
+- [University Hospitals Dorset, intervalos de referencia hematológicos](https://www.uhd.nhs.uk/directory/name/187-services/joint-service/pathology/haematology-medical-pathology/2389-test-repertoire-and-reference-ranges) (consultado el 24/11/2026). Ejemplo institucional de intervalos adultos; los rangos varían entre laboratorios y poblaciones.
+- [Royal Liverpool University Hospital, hemograma e intervalos de referencia](https://pathlabs.rlbuht.nhs.uk/fullbloodcount__h.htm) (consultado el 24/11/2026). Publica, entre otros, un intervalo institucional para RDW; se usa aquí solo como referencia didáctica.
+
+Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 
 # Tu cuaderno de prácticas
 
-## 7. Planificación y datos iniciales
+## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
+
+- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Fecha real de realización:** [dd/mm/aaaa]
+- **Grupo:** [Indica tu grupo]
+- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
+- **Rol o tarea principal:** [Describe tu participación]
+- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
+- **Caso elegido:** [A / B / C / D; solo uno]
+- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
+
+## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
-### [ALUMNADO · RELLENABLE] Ficha de trabajo
+### 8.1 Verificación previa
 
-| Elemento | Registro del alumnado |
-| --- | --- |
-| Tipo de actividad asignada | [Agotamiento por sectores / otro patrón autorizado / simulación / análisis de placa preparada] |
-| Tipo de medio de la placa | [Escribe aquí] |
-| Código o descripción autorizada del material | [Escribe aquí] |
-| Patrón de distribución previsto por el [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf) | [Sectores, zonas u otra denominación autorizada] |
-| Control, referencia o comparación disponible | [Escribe aquí] |
-| Evidencia que espero poder registrar | [Escribe aquí] |
-| Límite de lectura comunicado por el centro | [Escribe aquí] |
+Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
 
-### [ALUMNADO · RELLENABLE] Decisión de seguridad
+| Elemento | Listado del alumnado |
+|---|---|
+| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
+| Equipos | No aplica; actividad documental sin analizador ni muestra. |
+| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
 
-> Indica la medida de seguridad u organización del puesto que consideras más importante para prevenir contaminación cruzada en esta práctica y explica por qué.
+| Residuo previsto | Tipo |
+|---|---|
+| Papel usado, si se desecha | [Urbanos o asimilables a los urbanos / No aplica si se conserva] |
 
-[Escribe aquí]
+## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
----
+### 9.1 Registro de observaciones y cálculos
 
-## 9. Resultados y controles
+Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticios y no se modifican. En las demás celdas vacías, escribe el nombre, la definición y la fórmula con sus unidades; en parámetros de entrada indica «dato facilitado/no se calcula». Calcula el valor solo cuando no esté proporcionado. Redondea los resultados a una cifra decimal.
 
-### [ALUMNADO · RELLENABLE] Comprobación de controles
+| Aspecto | Registro del alumnado |
+|---|---|
+| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
+| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
+| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
 
-| Elemento que se revisa | Resultado | Evidencia | Consecuencia para la interpretación |
-| --- | --- | --- | --- |
-| Modalidad y trazabilidad correctamente declaradas | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
-| Placa y medio identificados | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
-| Actividad ejecutada u observada según la instrucción | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
-| Secuencia de zonas o sectores identificable | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
-| Lectura autorizada y control/referencia disponibles | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
-| Residuos y cierre de actividad registrados | [Conforme / no conforme / no aplica] | [Escribe aquí] | [Escribe aquí] |
+### Caso A
 
-### [ALUMNADO · RELLENABLE] Registro por zonas o sectores
+| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
+|---|---|---|---|---|
+| RBC |  |  |  | 3,60 × 10¹²/L |
+| Hb |  |  |  | 80 g/L |
+| Hct |  |  |  | 28 % |
+| VCM |  |  |  |  |
+| HCM |  |  |  |  |
+| CHCM |  |  |  |  |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
+| RDW-CV |  |  |  |  |
 
-| Zona o sector | Densidad o distribución del crecimiento | Colonias separadas observadas | Descripción objetiva | Fuente de la evidencia |
-| --- | --- | --- | --- | --- |
-| Inicial | [Confluente / abundante / escaso / sin crecimiento / no aplica] | [Sí / no / no valorable] | [Escribe aquí] | [Propia / demostración / placa docente / simulación] |
-| Intermedio | [Confluente / abundante / escaso / sin crecimiento / no aplica] | [Sí / no / no valorable] | [Escribe aquí] | [Propia / demostración / placa docente / simulación] |
-| Final | [Confluente / abundante / escaso / sin crecimiento / no aplica] | [Sí / no / no valorable] | [Escribe aquí] | [Propia / demostración / placa docente / simulación] |
+### Caso B
 
-### [ALUMNADO · RELLENABLE] Descripción de una colonia potencialmente aislada
+| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
+|---|---|---|---|---|
+| RBC |  |  |  | 2,70 × 10¹²/L |
+| Hb |  |  |  | 100 g/L |
+| Hct |  |  |  | 30 % |
+| VCM |  |  |  |  |
+| HCM |  |  |  |  |
+| CHCM |  |  |  |  |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 19,0 fL |
+| RDW-CV |  |  |  |  |
 
-| Característica observable | Registro |
-| --- | --- |
-| Código de colonia o zona | [Escribe aquí] |
-| Posición respecto al patrón de agotamiento | [Escribe aquí] |
-| Tamaño aproximado | [Escribe aquí] |
-| Forma, borde y elevación | [Escribe aquí] |
-| Color, brillo, opacidad o textura | [Escribe aquí] |
-| Limitación de la observación | [Escribe aquí] |
+### Caso C
 
-> Si no se observan colonias separadas, indícalo con claridad y explica qué evidencia apoya esa afirmación. No selecciones ni manipules colonias fuera de lo autorizado.
+| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
+|---|---|---|---|---|
+| RBC |  |  |  | 3,20 × 10¹²/L |
+| Hb |  |  |  | 96 g/L |
+| Hct |  |  |  | 29 % |
+| VCM |  |  |  |  |
+| HCM |  |  |  |  |
+| CHCM |  |  |  |  |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
+| RDW-CV |  |  |  |  |
 
-### [ALUMNADO · RELLENABLE] Síntesis del resultado
+### Caso D
 
-> Resume en 3–5 líneas si el patrón observado permite valorar, impide valorar o no aporta datos suficientes para valorar el aislamiento de colonias. Incluye al menos una limitación.
+| Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
+|---|---|---|---|---|
+| RBC |  |  |  | 6,30 × 10¹²/L |
+| Hb |  |  |  | 185 g/L |
+| Hct |  |  |  | 56 % |
+| VCM |  |  |  |  |
+| HCM |  |  |  |  |
+| CHCM |  |  |  |  |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 12,2 fL |
+| RDW-CV |  |  |  |  |
 
-[Escribe aquí]
+## 10. Evidencias visuales [PROFESOR · FIJO]
 
----
+La actividad es documental y no requiere fotografías de muestras, equipos ni procedimientos. La tabla del caso elegida y completada en el apartado 9.1 es la evidencia visual y numérica del trabajo; no añadas imágenes que repitan esos datos ni representaciones de histogramas que no se hayan facilitado.
 
-## 10. Evidencias visuales
+## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
-### [ALUMNADO · RELLENABLE]
+| Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
+|---|---|---|---|
+| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
 
-Incluye imágenes propias solo si su captura está autorizada. Si proceden del centro, de una simulación o de una placa de referencia, indícalo expresamente. Evita mostrar rostros, datos personales, etiquetas sensibles o material no autorizado.
+## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
-### Imagen 1 — Preparación e identificación segura
+Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
 
-![Preparación e identificación segura](../assets/P12/preparacion_e_identificacion_segura_01.jpg)
+[Escribe aquí tu interpretación técnica.]
 
-> **Indicaciones:** Puede mostrar el puesto preparado, la placa cerrada y codificada de forma no sensible, o una representación de la simulación.
+## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra: [Escribe aquí]
+¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
 
-### Imagen 2 — Desarrollo de la actividad
+[Escribe aquí tu conclusión.]
 
-![Desarrollo de la actividad](../assets/P12/desarrollo_de_la_actividad_02.jpg)
+## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
-> **Indicaciones:** Puede mostrar una demostración autorizada, una representación del patrón de zonas o la evidencia de una simulación.
+Responde individualmente a partir del caso que elegiste.
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra: [Escribe aquí]
+**1. Cálculo:** ¿Qué comprobación te ayudó a detectar un posible error de unidades o de sustitución?
 
-### Imagen 3 — Lectura de la placa o resultado
+   [Respuesta del alumnado]
 
-![Lectura de la placa o resultado](../assets/P12/lectura_de_la_placa_o_resultado_03.jpg)
+**2. Pruebas complementarias:** ¿Qué dato o prueba diagnóstica adicional tendría más valor para distinguir las causas que propusiste y por qué?
 
-> **Indicaciones:** Debe permitir reconocer las zonas de mayor y menor densidad, o bien un resultado docente que se analice en la tabla.
+   [Respuesta del alumnado]
 
-- Pie de foto técnico: [Escribe aquí]
-- Autoría y procedencia: [Propia / docente / simulación / material de referencia]
-- Qué demuestra y qué no permite concluir: [Escribe aquí]
+**3. Extensión de sangre periférica:** ¿En tu caso concreto, sería de utilidad realizar una extensión, tinción y observación al microscopio? ¿Por qué?
 
----
+   [Respuesta del alumnado]
 
-## 11. Incidencias y acciones correctoras
+**4. Parámetros:** ¿Qué dos parámetros de los anteriores consideras más importantes en el estudio de las anemias? ¿Por qué?
 
-### [ALUMNADO · RELLENABLE]
+   [Respuesta del alumnado]
 
-| Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
-| --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
----
-
-## 12. Interpretación técnica
-
-### [ALUMNADO · RELLENABLE]
-
-Redacta una interpretación breve y fundamentada:
-
-1. Explica cómo cambió, o cómo debería cambiar, la densidad de crecimiento entre las zonas registradas.
-2. Indica si se observan colonias potencialmente aisladas y qué evidencia sostiene esa valoración.
-3. Relaciona el resultado con el control, la modalidad de trabajo y el medio empleado.
-4. Explica qué comprobación o prueba posterior sería necesaria antes de concluir que un cultivo es puro o que una colonia está identificada.
-
-[Escribe aquí]
-
-> **Recordatorio.** La descripción macroscópica es un registro de observación. No permite identificar de forma definitiva un microorganismo ni atribuir un significado clínico sin las pruebas y los controles pertinentes.
-
----
-
-## 13. Conclusión
-
-### [ALUMNADO · RELLENABLE]
-
-> Redacta una conclusión de 4–6 líneas. Debe diferenciar entre: (a) si la actividad se ejecutó, observó o simuló conforme a la modalidad asignada; (b) si se obtuvo o se pudo valorar aislamiento; y (c) qué limitación mantiene la interpretación.
-
-[Escribe aquí]
-
----
-
-## 14. Reflexión profesional
-
-### [ALUMNADO · RELLENABLE]
-
-1. **Procedimiento.** ¿Qué decisión técnica u organizativa resulta más importante para que el agotamiento progresivo pueda generar zonas con menor densidad de crecimiento? Explica cómo la comprobaste en tu modalidad de trabajo.
-
-   [Respuesta]
-
-2. **Interpretación.** ¿Qué observaciones te permiten distinguir entre crecimiento confluyente y colonias potencialmente aisladas? Indica también una limitación de esa lectura.
-
-   [Respuesta]
-
-3. **Conclusiones.** ¿Por qué una colonia aparentemente aislada no equivale todavía a un cultivo puro ni a una identificación? ¿Qué evidencias adicionales serían necesarias?
-
-   [Respuesta]
-
-4. **Aprendizaje y transferencia.** ¿Cómo aplicarías lo aprendido sobre técnica aséptica, trazabilidad y descripción objetiva en una práctica posterior que requiera seleccionar una colonia o comparar distintos medios?
-
-   [Respuesta]
-
----
-
-## 15. Trazabilidad y entrega
-
-### [ALUMNADO · RELLENABLE]
-
-| Elemento | Registro |
-| --- | --- |
-| Código de práctica | P12 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
-| Modalidad declarada | [Escribe aquí] |
-| [PNT](https://seimc.org/wp-content/uploads/2025/06/seimc-procedimientomicrobiologia1a.pdf), instrucción o recurso docente consultado | [Escribe aquí] |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
-
----
+| Campo | Registro del alumnado |
+|---|---|
+| Identificador de práctica | `P12` |
+| Fecha | [dd/mm/aaaa] |
+| UD / RA / CE | `UD4 / RA03 / CE03.a, CE03.b, CE03.d, CE03.f, CE03.g` |
+| Agrupamiento | Individual; una sola tabla de caso. |
+| Modalidad y origen de evidencia | [Completa] |
+| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Resultado | [Resume o enlaza al apartado 9.1] |
+| Interpretación | [Resume o enlaza al apartado 12] |
+| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Ruta de residuos | [Completa o «No aplica»] |
+| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
