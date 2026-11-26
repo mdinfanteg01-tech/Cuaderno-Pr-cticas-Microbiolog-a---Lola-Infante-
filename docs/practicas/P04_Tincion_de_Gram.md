@@ -195,14 +195,14 @@ _100x_06.jpg`
 
 ![Campo microscópico de la preparación teñida a 100x](../assets
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Bacilos en cadena Gram Positivos
+**Autoría y procedencia:** Propia / compartida con la pareja
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+Debido a que en nuestra muestra no pudimos ver mucho, bien  por haber dispuesto poca muestra en la placa o haber realizado mal los lavados  de la tinción. Utilizamos para ver en el microscopio la muestra de otro grupo.
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
