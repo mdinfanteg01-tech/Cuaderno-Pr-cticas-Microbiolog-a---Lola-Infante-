@@ -231,7 +231,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 ### Imagen 1 — Puesto y reactivos identificados
 
-**Archivo previsto:** `../assets/P15/reactivos_y_puesto_preparado_01.jpg`
+**Archivo previsto:** `../assets/P15/<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 43 (2)" src="https://github.com/user-attachments/assets/8bf22358-eb6f-4bdb-a20d-7e2b72a4402b" />
+`
 
 ![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 43 (1)" src="https://github.com/user-attachments/assets/2ff5f12c-eaae-4368-8f48-8d241230443<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 35" src="https://github.com/user-attachments/assets/2e55bb50-d327-45bf-ab00-eb02e299bba6" />
 5" />
