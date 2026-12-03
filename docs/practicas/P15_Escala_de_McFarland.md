@@ -219,9 +219,16 @@ Registra los datos de la preparación real realizada. Escribe «No aplica» en c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Cálculos (si procede) |Agar Nutritivo 23-----1000
+                                         x----- 122   x= 122x23/1000= 2,806
+                                         V1= C2xV2/C1      V1= 1x110/25=4,4mL de acido sulfúrico y el resto de agua destilada|
+                                         110-4,4=105,6mL
+                                         105,6mL de agua y 4,4mL de acido sulfurico.
+                                         
+| Configuración de equipos  No procede |
+| Características del producto o resultado final |Tubo de ensayo de vidrio borosilicato: Con diámetro interno uniforme, sin ralladuras ni defectos ópticos, y tapón de rosca hermético para evitar la evaporación del patrón y alterar su concentración. 
+Inóculo bacteriano estandarizado: Suspensión homogénea en solución salina fisiológica libre de grumos o agregados visibles, lista para sembrar en los primeros 15 minutos tras su ajuste(para evitar que la multiplicación bacteriana altere la concentración).
+Aspecto visual: Turbidez idéntica al tubo patrón 0,5, exactamente el mismo grado de opacidad.
 
 ## 10. Evidencias visuales
 
@@ -289,7 +296,7 @@ _patrones_mcfarland_05.jpg)
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias” | Posible riesgo pero no se produjo | Precaución bien cubiertas para prevenir posibles salpicaduras. | [Sí / no / no aplica] | [Escribe aquí] |
 
 ---
 
