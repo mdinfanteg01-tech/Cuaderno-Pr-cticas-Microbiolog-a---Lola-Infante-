@@ -233,7 +233,9 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 **Archivo previsto:** `../assets/P15/reactivos_y_puesto_preparado_01.jpg`
 
-![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto_preparado_01.jpg)
+![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 43 (1)" src="https://github.com/user-attachments/assets/2ff5f12c-eaae-4368-8f48-8d241230443<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 35" src="https://github.com/user-attachments/assets/2e55bb50-d327-45bf-ab00-eb02e299bba6" />
+5" />
+_preparado_01.jpg)
 
 - Pie de foto técnico: [Describe los reactivos identificados y el material dispuesto, sin mostrar manipulación no autorizada]
 - Autoría y procedencia: [Propia, autorizada]
@@ -242,7 +244,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 **Archivo previsto:** `../assets/P15/disolucion_acido_sulfurico_02.jpg`
 
-![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/disolucion_acido_sulfurico_02.jpg)
+![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/diso<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 42" src="https://github.com/user-attachments/assets/1b7798aa-2edb-4c0b-9199-1897bb80e847" />
+lucion_acido_sulfurico_02.jpg)
 
 - Pie de foto técnico: [Describe la etapa realizada y la supervisión recibida]
 - Autoría y procedencia: [Propia, autorizada]
@@ -251,7 +254,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 **Archivo previsto:** `../assets/P15/disolucion_cloruro_bario_03.jpg`
 
-![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
+![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/di<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 41" src="https://github.com/user-attachments/assets/d194e916-4a25-4360-97dc-9917299bea65" />
+solucion_cloruro_bario_03.jpg)
 
 - Pie de foto técnico: [Describe la preparación realizada y el material utilizado]
 - Autoría y procedencia: [Propia, autorizada]
@@ -260,8 +264,9 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 **Archivo previsto:** `../assets/P15/distribucion_en_tubos_04.jpg`
 
-![Distribución de volúmenes en los diez tubos](../assets/P15/distribucion_en_tubos_04.jpg)
-
+![Distribución de volúmenes en los diez tubos](../assets/P15/<img width="1536" height="2040" alt="WhatsApp Image 2026-12-03 at 08 42 33" src="https://github.com/user-attachments/assets/3389429e-7c42-4f82-a1ec-b634e25a92ef" />
+.jpg
+)
 - Pie de foto técnico: [Describe la fase y los niveles preparados]
 - Autoría y procedencia: [Propia, autorizada]
 
@@ -269,7 +274,8 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 **Archivo previsto:** `../assets/P15/serie_final_patrones_mcfarland_05.jpg`
 
-![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
+![Serie final de diez patrones de turbidez](../assets/P15/serie_final<img width="2040" height="1536" alt="WhatsApp Image 2026-12-03 at 09 02 09" src="https://github.com/user-attachments/assets/745e7788-f055-4214-93bb-145f7a4b3469" />
+_patrones_mcfarland_05.jpg)
 
 - Pie de foto técnico: [Describe el orden, la identificación y el gradiente observado]
 - Autoría y procedencia: [Propia, autorizada]
