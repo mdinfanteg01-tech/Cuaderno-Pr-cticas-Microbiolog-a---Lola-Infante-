@@ -34,7 +34,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de preparación | 2/12/2026 |
 | Rol desempeñado |Cálculos / preparación de disoluciones / distribución en tubos / registro|
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | [Escribe aquí, sin datos personales] |
+| Código del lote docente | SUAC-25A-1K0 SULFURIC ACID 25% ACR |
 
 ---
 
@@ -63,9 +63,9 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
-
----
+> Mi objetivo técnico en esta práctica es estandarizar la concentracion celular de una suspensión bacteriana (expresada en UFC/mL) mediante la comparación visual o espectrofotometrica de su turbidez frente a patrones quimicos de sulfato de bario (BaSO4), asegurando un inoculo reproducible para pruebas de sensibilidad antimicrobiana (como el antibiograma por difusión en disco)
+> Acción observable: Ajustar la turbidez de una suspensión bacteriana en solución salina estéril hasta igualar, la densidad del patrón 0,5 de Mc Farland (Equivalente a 1,5x108 UFC/mL), verificando la coincidencia frente a una tarjeta con líneas negras de contraste (tarjeta
+de Wickerham) o midiendo una absorbancia de 0,8-0,10 a 625 nm en el espectofotómetro.
 
 ## 4. Recursos, seguridad y autorización
 
