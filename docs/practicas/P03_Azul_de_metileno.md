@@ -201,7 +201,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  “No se detectaron incidencias”
+|  Se detectaron incidencias
 
 ## 14. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
