@@ -128,7 +128,23 @@ El documento adjunto propone una preparación directa y otra tras concentración
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-Espero encontrar microorganismos, el azul de metileno permitirá aumentar el contraste de algunas estructuras y facilitar su observación al microscopio.
+Esperaba que la tinción con azul de metileno aumentara el contraste respecto a la preparación en fresco de la P02 y que hiciera mas visibles los contornos y los detalles internos de los microorganismos presentes y facilitar su observación al microscopio.
+9. Controles y resultados de la tinción (ALUMNADO  RELLENABLE  DURANTE)
+9.1 Comprobación de calidad
+Reactivo correctamente identificado y apto para su uso
+Evidencia observada
+Frasco etiquetado, con FDS accesible y dentro de caducidad (confirnmar).
+¿Resultado valido?
+sí
+Justificación
+Cumple el control de reactivo vigente conforme a la FDS
+Preparación sin burbujas o artefactos limitantes
+Evidencia observada
+Cubreobjetos colocado desde un borde, sin burbujas que impidieran la lectura (confirmar).
+Resultado válido?
+Sí
+Justificación
+No fue posible evaluar el contraste porque no había elementos que resaltar.
 
 ## 10. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -146,25 +162,25 @@ Espero encontrar microorganismos, el azul de metileno permitirá aumentar el con
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
+| [Observación 1] | Contraste | sin estructuras visibles | Contraste no evaluable|
+| [Observación 2] | Tinción vital directa | Preparación concentrada teñida |  No se observaron|
+| [Observación 3] | No se observó movimiento | Ausencia de organismos vivos | Dificultad vino de la muestra, no de la tecnica. |
 
 ## 11. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital con azul de metileno | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | [Completa] | [Completa] | [Completa] |
-| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
-| Movimiento observado | [Completa] | [Completa] | [Completa] |
-| Facilidad de observación | [Completa] | [Completa] | [Completa] |
-| Limitaciones | [Completa] | [Completa] | [Completa] |
+| Contraste | Sin estructuras visibles | [Completa] | [Completa] |
+| Morfología o detalles visibles |No se observaron | [Completa] | [Completa] |
+| Movimiento observado | No se observaron| [Completa] | [Completa] |
+| Facilidad de observación | | No se detectaron organismos | [Completa] |
+| Limitaciones |Limitación, la muestra. | [Completa] | [Completa] |
 
 ### Resultado principal
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-[Escribe aquí el resultado principal.]
+La tinción no aporto información adicional de la muestra porque la muestra no contenía organismos.
 
 ## 12. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -201,19 +217,19 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  Se detectaron incidencias
+|  La preparación teñida no mostró estructuras visibles, de modo que no pude valorar que información hacía más visible el colorante. Lo mas probable es que el problema es que el problema fuera la muestra y no la tecnica.
 
 ## 14. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-Tinción de Gram de muestra de agua de rio, observada a 400x. Se observan microorganismos Gram positivos (violeta), dispuestos en agregados irregulares y racimos, con algunos bacilos aislados o en cadenas cortas. Generos frecuentes en ambientes acuaticos.
+Preparé y observe la tinción vital directa con azul de metileno sobre agua del rio Guadiana, pero no alcancé el objetivo de describir y comparar rasgos con la observación en fresco, porque no se distinguió ninguna estructura. La evidencia es el registro de los campos observados.
 
 ## 15. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar una tinción vital con azul de metileno. Sustenta tu conclusión con evidencias concretas y menciona una limitación de la práctica o del material utilizado.
 
-La preparación,  observación y comparación si se alcanzaron.  La limitación que le veo es la poca especificidad, tiñe también restos celulares, materia organica y detritos, que se pueden confundir con bacterias.
+La preparación,  observación y comparación si se alcanzaron.  La limitación está en la muestra solo se pudo ver materia organica y detritos.
 
 ## 16. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -225,7 +241,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 2. **Interpretación:** ¿Qué característica pudo observarse mejor tras añadir azul de metileno y qué cambio podría ser consecuencia del colorante, de una burbuja o de un artefacto?
 
- La característica que mejor se observa es la morfología y la disposición (forma, tamaño y agrupación: cocos, bacilos, racimos, cadenas) El azul de metileno da contraste azul sobre fondo claro, y con buen contraste también se ve algo de estructura interna (zonas mas densas o gránulos
+ La característica que no pudimos observa es la morfología y la disposición (forma, tamaño y agrupación: cocos, bacilos, racimos, cadenas) El azul de metileno da contraste azul sobre fondo claro, y con buen contraste también se ve algo de estructura interna (zonas mas densas o gránulos) Pero debido a la muestra no conseguimos verlos.
 
 3. **Conclusiones:** A partir de la comparación con P02, ¿en qué situación elegirías una preparación en fresco y en cuál una tinción vital? Justifica tu decisión con tus resultados.
 
@@ -234,7 +250,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 5. **Aprendizaje y transferencia:** ¿Qué medida de seguridad química o de calidad aplicarás de forma sistemática en futuras tinciones, y cómo evitará un error técnico o de interpretación?
 
-   Guantes, bata, los colorantes manchas e irritan. Etiquetar los reactivos con fecha y no mezclar residuos. Desechar colorantes y material contaminado en los contenedores adecuados, y desinfectar la superficie al terminar. Tratar la muestra de agua de rio como potencial patogeno.
+   Guantes, bata, los colorantes manchan e irritan. Etiquetar los reactivos con fecha y no mezclar residuos. Desechar colorantes y material contaminado en los contenedores adecuados, y desinfectar la superficie al terminar. Tratar la muestra de agua de rio como potencial patogeno.
 
 ## 17. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
