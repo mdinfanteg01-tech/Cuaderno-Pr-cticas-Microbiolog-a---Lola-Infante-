@@ -236,14 +236,15 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrars.
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia as<img width="1536" height="2040" alt="image" src="https://githu/>
+<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/959a640f-1f6c-4e74-a8a1-79ccec4fb5c1" />
 ignada, sin datos sensible]<br>
 **Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/dca4849c-38b8-482d-b09a-6e62dc3089b2" />
+**Evidencia:** [Inserta aquí la fotografía autorizada de<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/877079a5-823c-4079-8ca5-bf513197c6af" />
+ la<img width="1536" height="2040" alt="image" src="https://github.com/user-att />
  realización de la estría en el agar inclinado.]<br>
 **Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
