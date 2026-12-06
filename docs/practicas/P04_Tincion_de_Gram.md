@@ -187,12 +187,13 @@ g)
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
-**Archivo previsto:** `../assets/<img width="1200" height="1600" alt="WhatsApp Image 2026-12-06 at 11 04 17" src="https://github.com/user-attachments/assets/7ccf99eb-fbb8-4dad<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/040412ba-331e-4474-8ea2-4b00075f8ba9" />
+**Archivo previsto:** `../assets/<img width="1200" height="1600" alt="WhatsApp Image 2026-12-06 at 11 04 17" src="https://github.com/user-attachments/assets/7ccf99eb-fbb8-4dad<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/040412ba-331e-4474-8ea2-4b00075f8b
 -ad1a-05f56c28dc3f" />
 o<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 14 16 31 (1)" src="https://github.com/user-attachments/assets/a7eb3f2b-a700-4be8-a109-47d8adc5c65c" />
 _100x_06.jpg`
 
-![Campo microscópico de la preparación teñida a 100x](../assets
+![Campo microscópico de la preparaci<img width="1200" height="1600" alt="WhatsApp Image 2026-12-06 at 11 04 17 (1)" src="https://github.com/user-attachments/assets/66642362-f9c2-4a18-afd8-48166005afc2" />
+ón teñida a 100x](../assets
 
 **Pie de foto técnico:** Bacilos en cadena Gram Positivos
 **Autoría y procedencia:** Propia / compartida con la pareja
