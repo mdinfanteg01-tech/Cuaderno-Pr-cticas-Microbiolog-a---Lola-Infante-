@@ -236,7 +236,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrars.
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia as<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/406f408b-4fb3-4920-856f-1f9df6b03b2a" />
+**Evidencia:** [Inserta aquí la fotografía autorizada de la colonia as<img width="1536" height="2040" alt="image" src="https://githu/>
 ignada, sin datos sensible]<br>
 **Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
