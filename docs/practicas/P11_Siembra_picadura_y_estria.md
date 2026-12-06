@@ -258,7 +258,8 @@ lización de la picadura en el medio sólido recto.]<br>
 **Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
-<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/8c5deefa-547f-412a-9cff-edbbd1deb7b1" />
+<img width="1536" height="2040" alt="image" src="https://<img width="2040" height="1377" alt="image" src="https://github.com/user-attachments/assets/94123ae7-dd02-445e-971f-02d0b5dacddb" />
+github.com/user-attachments/assets/8/>
 [Uploading image.png…]()
 o.]<br>
 **Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
