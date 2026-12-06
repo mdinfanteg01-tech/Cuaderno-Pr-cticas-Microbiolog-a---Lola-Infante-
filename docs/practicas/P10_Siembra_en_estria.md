@@ -1,13 +1,3 @@
----
-
-
-
- 
-
-
-
----
----
 title: "P10 — Siembra en estría simple o continua"
 practice_id: P10
 unit: "UD3 — Bacteriología: técnicas de cultivo, aislamiento y recuento"
@@ -115,12 +105,12 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 - **Nombre y apellidos:** Lola Infante Garcia
 - **Fecha de ejecución:** 04/11/2026
-- **Fecha de lectura, si procede:** [dd/mm/aaaa / pendiente / no aplicaba]
+- **Fecha de lectura, si procede:**  pendiente 
 - **Grupo:** 2ºLCB
-- **Pareja de trabajo, si procede:** Pareja/Alison
+- **Pareja de trabajo, si procede:** Pareja/Allison
 - **Rol o tarea principal que realizaste:** Técnico
 - **Modalidad realmente realizada:**  Por parejas
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** Pseudomonas
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -130,14 +120,16 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Papel vegetal, asa de siembra, gradilla |
+| Instrumental | Papel vegetal, asa de siembra, gradilla, marcador resistente. |
 | Equipos | Mechero Bunset / Incubadora Raypa. |
-| Reactivos/materiales No aplica |
+| Reactivos materiales  Cultivo liquido de la P08 ( tubo con caldo BHI); placa con medio solido de la P09; desinfectante, EPI. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| Urbanos o asimilables a los urbanos.
-
+|Papel limpieza con desinfectante       Urbanos o asimilables a los urbanos.
+ Guantes usados                         Biológicos o infecciosos.
+ Placa sembrada tras la lectura         Biológicos o infecciosos.
+ 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -146,8 +138,9 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | No aplica.  |
-| Configuración de equipos (si procede) | Encendemos el mechero Bunset, abriendo antes la llave de paso del gas y controlamos la llama a nuestra necesidad. |
-| Características del producto o resultado final | Una vez obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Configuración de equipos (si procede) | Estufa de incubación con placa invertida.
+  Mechero Bunsen, encendemos abriendo antes la llave de paso del gas y controlamos la llama a nuestra necesidad. |
+| Características del producto o resultado final |  Cultivo liquido de P08  sembrado en placa. Lectura macroscópica tras la incubación.     Hallazgos observados, colonia blanquecina con forma redonda. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -157,43 +150,46 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
 
-- **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
-- **Control de seguridad o trazabilidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:**  Puesto desinfectado con material dispuesto y placa de cultivo etiquetada.
+- **Control de seguridad o trazabilidad que demuestra:** Identificación de la placa y del tubo (trazabilidad P08) y puesto preparado antes de abrir nada.
+- **Autoría:** Compartida con  pareja.
 
 ### Imagen 2 — Patrón de siembra
 
 ![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
 
-- **Pie de foto:** [Qué se observa durante la estría]
-- **Decisión técnica asociada:** [Completa]
-- **Origen de la imagen:** [Ejecución propia supervisada; indica quién la tomó]
+- **Pie de foto:**  Estría continua en zig-zag desde un extremo de la placa, con el asa paralela al agar y las lineas separándose progresivamente.
+- **Decisión técnica asociada:** Mantener la placa abierta el mínimo tiempo y no cruzar ni perforar para agotar el inoculo y favorecer colonias aisladas.
+- **Origen de la imagen:** Ejecución propia supervisada.
 
 ### Imagen 3 — Lectura macroscópica
 
 ![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
 
-- **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** Placa incubada, colonia aislada al final
+- **Relación con el resultado principal:** Respalda la descripción de distribución y densidad, no permite afirmar identidad ni pureza.
+- **Autoría y origen:** Propia.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | [Completa] | [Completa] |  No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+La calidad de la técnica se valora por tres criterios: estrías regulares sin perforar ni cruzar el agar, trazabilidad completa con P08 y placa invertida e incubada en las condiciones confirmadas. Si el patrón muestra crecimiento denso al inicio y colonias separadas hacia el final, indica que el asa fue diluyendo el inóculo de forma progresiva, que es el objetivo de la técnica. Los controles que apoyan la lectura son la placa etiquetada, el tubo de origen registrado, el medio íntegro y el uso del EPI y desinfección del puesto.
+Si apareciera un resultado no esperado, las incidencias que lo explicarían serían: asa insuficientemente enfriada (poco crecimiento), exceso de inoculo o líneas cruzadas (crecimiento confluyente sin colonias aisladas), perforación del agar (crecimiento irregular en surcos) o apertura prolongada de la placa (colonias ajenas a la estría). La ausencia de crecimiento no se interpreta como fallo sin revisar antes trazabilidad, viabilidad del cultivo de P08 y condiciones de incubación.
+Una descripción macroscópica no identifica un microorganismo ni declara pureza porque colonias de aspecto parecido pueden pertenecer a especies distintas, y una sola placa no excluye contaminantes minoritarios. Harían falta controles posteriores (p ej. tinción de Gram de las colonias, resiembra de una colonia aislada, pruebas bioquímicas).
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+El objetivo era realizar una siembra en estría simple o continua de forma segura. Siguiendo el PNT-010, con EPI, puesto desinfectado, ruta autorizada y placa cerrada salvo durante la transferencia, se completo el procedimiento y se registro la trazabilidad con el P08.
+Ajusta a tu resultado: el patrón observado permite describir la distribución del crecimiento y es compatible con una siembra correcta. Limitaciones: la técnica es cualitativa y la lectura macroscopica no confirma identidad ni pureza; queda pendiente cualquier control posterior que indique el profesor.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -201,36 +197,37 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento.** ¿Por qué es crítico el tiempo de enfriamiento del asa de siembra tras esterilizarla a la llama, y cómo te aseguraste de hacerlo correctamente sin comprometer la zona de esterilidad?
 
-[Respuesta del alumnado]
+Un asa al rojo o aún caliente mata las células del inoculo (se obtiene poco o ningún crecimiento), Puede romper el agar y generar chisporreteo y aerosoles con material biológico. Por eso se deja enfriar unos segundos, cerca de la llama y sin apoyarla en ninguna superficie, y se comprueba tocando una zona estéril del agar sin inoculo antes de estriar. Mantuve el asa dentro de la zona esteril (cerca de la llama, sin moverla sobre superficies ajenas). 
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+ Cultivo mixto: morfologías distintas dentro del trazado de la estría, repetidas en varias zonas y proporciones similares, incluso en colonias aisladas del final.
+ contaminación ambiental: colonias aisladas fuera de la estría (en zonas que el  asa no toco, cerca del borde o de la tapa), normalmente pocas y de un único aspecto. Ayudaría también una placa control sin inocular, incubada igual, y confirmar con tinción de Gram y resiembra de colonias aisladas.
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+ De forma definitiva, solo que el cultivo de partida contenía células viables, porque hubo crecimiento. La estría simple no es cuantitativa: el numero y la separación de colonias dependen de la separación de colonias dependen de la cantidad de inoculo tomada y de cómo se trazo la estría, así que no permite concluir la concentración. Para estimarla haría falta diluciones seriadas y recuento en placa.
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+Presionar el asa contra el agar y sostenerla inclinada: rompe la superficie, crea surcos que fusionan colonias y arruina el aislamiento. El asa debe ir paralela al medio, con una presión mínima y la placa abierta solo lo imprescindible. Es el error más frecuente y el que más afecta al resultado, y se corrige con la postura desde el primer intento.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
+| Fecha de ejecución / lectura | 04/11/2026 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de la placa | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento |  pareja/Allison |
+| Modalidad y origen del material o evidencia | Ejecución real supervisada, cultivo liquido P08|
+| Placa, medio y referencia autorizada | Placa PNT-010 |
+| Controles | Trazabilidad con P08, tubo y medio íntegros, EPI y desinfección, placa etiquetada, invertida e incubada, lectura sin      afirmar identidad ni pureza. |
+| Resultado | apartado 9.1 |
+| Interpretación | apartado 12 |
+| Incidencias, medidas y escalado | apartado 11 |
+| Ruta de residuos y estado final de la placa | Residuos biológicos o infeccioso según la ruta del centro|
+| Estado de entrega |  pendiente de revisión / entregado / corregido |
 
 ## 16. Fuentes técnicas y documentales
 
