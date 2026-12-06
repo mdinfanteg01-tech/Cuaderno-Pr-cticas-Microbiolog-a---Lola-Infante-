@@ -1,6 +1,3 @@
-
-
-
 title: "P07 — Elaboración de caldo BHI: seis tubos de 8 mL por grupo"
 practice_id: P07
 unit: "UD3 — Bacteriología: técnicas de cultivo, aislamiento y recuento"
@@ -11,7 +8,6 @@ page_type: practical-notebook
 student_completion: individual
 reference_document: "PRACTICAL_PROGRAM.md — P07; etiqueta o ficha técnica del caldo BHI utilizado"
 ---
-
 # P07 — Elaboración de caldo BHI: seis tubos de 8 mL por grupo
 
 > **Estado de esta página:** Cada grupo prepara un lote; cada estudiante completa individualmente los cálculos, registros, interpretación y reflexión. Identifica si una fase fue realizada, observada como demostración o analizada documentalmente.
@@ -133,14 +129,18 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Papel vegetal, Gradilla, 6 tubos de ensayos, varilla agitadora, pipeta graduada, pera, cucharilla, vidrio de reloj|
-| Equipos | Balanza, microondas, Autoclave |
-| Reactivos/materiales |Caldo BHI BROTH,  |
+| Instrumental | Papel vegetal, Gradilla, 6 tubos de ensayos, varilla agitadora, pipeta graduada, pera, cucharilla o espatula, vidrio de reloj. EPI y guantes térmicos para descarga.|
+| Equipos | Balanza verificada, microondas para calentar y Autoclave.|
+| Reactivos/materiales |Caldo BHI BROTH deshidratado con corrector de pH incorporado, agua destilada |
 
 | Residuo previsto | Tipo |
 |---|---|
-| No aplica | Urbanos o asimilables a los urbanos /  / |
-
+| Restos de polvo de BHI y papel de pesada.|    Urbanos o asimilables a los urbanos. |
+  Guantes y puntas de pipetas de un solo uso.   Urbanos o asimilables a los urbanos.
+  Caldo BHI sobrante sin inocular.              Urbanos o asimilables a los urbanos.
+  Tubo o vidrio roto si ocurriera.              Punzocortantes.
+  Tubo con turbidez o contaminación o contaminación sospechosa si apareciera.  Biológicos o infecciosos.
+  
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
