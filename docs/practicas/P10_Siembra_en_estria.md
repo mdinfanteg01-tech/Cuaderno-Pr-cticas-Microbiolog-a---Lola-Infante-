@@ -148,7 +148,8 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ### Imagen 1 — Preparación segura
 
-![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
+![Preparación segura](../assets/P10/preparacion_segur<img width="1536" height="2040" alt="WhatsApp Image 2026-12-06 at 16 58 40" src="https://github.com/user-attachments/assets/bc8157fe-44a7-47a5-a25a-44e0ca87954d" />
+a_01.jpg)
 
 - **Pie de foto:**  Puesto desinfectado con material dispuesto y placa de cultivo etiquetada.
 - **Control de seguridad o trazabilidad que demuestra:** Identificación de la placa y del tubo (trazabilidad P08) y puesto preparado antes de abrir nada.
@@ -156,7 +157,8 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ### Imagen 2 — Patrón de siembra
 
-![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
+![Patrón de siembra](../assets/P10/patron_de_siembra_o<img width="1536" height="2040" alt="WhatsApp Image 2026-12-06 at 16 58 38" src="https://github.com/user-attachments/assets/2f80cafb-2b06-4c5d-94be-1285175b5728" />
+_demostracion_02.jpg)
 
 - **Pie de foto:**  Estría continua en zig-zag desde un extremo de la placa, con el asa paralela al agar y las lineas separándose progresivamente.
 - **Decisión técnica asociada:** Mantener la placa abierta el mínimo tiempo y no cruzar ni perforar para agotar el inoculo y favorecer colonias aisladas.
@@ -164,7 +166,8 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 
 ### Imagen 3 — Lectura macroscópica
 
-![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
+![Lectura macroscópica](../assets/P10/lectura<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/ead9f2f8-5c02-4216-bfad-bec8fcec4df5" />
+_macroscopica_o_resultado_docente_03.jpg)
 
 - **Pie de foto:** Placa incubada, colonia aislada al final
 - **Relación con el resultado principal:** Respalda la descripción de distribución y densidad, no permite afirmar identidad ni pureza.
