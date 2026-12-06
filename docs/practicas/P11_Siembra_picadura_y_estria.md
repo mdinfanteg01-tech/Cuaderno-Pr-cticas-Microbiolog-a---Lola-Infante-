@@ -1,7 +1,3 @@
-<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/863b7183-c177-4559-8ef7-ac187173ee7f" />---
-
-
-
 title: "P11 — Siembra por picadura y estría en tubo"
 practice_id: "P11"
 unit: "UD3 — Preparación, siembra y cultivo de muestras microbiológicas"
@@ -32,7 +28,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Campo | Registro del alumnado |
 | --- | --- |
 | Nombre y apellidos |Lola Infante García|
-| Grupo / pareja de trabajo |  |
+| Grupo / pareja de trabajo |pareja/Allison  |
 | Fecha de realización | [18/10/2026] |
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
 | Rol desempeñado | Técnico LCB |
