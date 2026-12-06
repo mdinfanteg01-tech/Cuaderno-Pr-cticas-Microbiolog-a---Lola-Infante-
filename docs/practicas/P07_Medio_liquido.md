@@ -165,8 +165,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 1. Masa pesada y envase del BHI; documenta la dosis y el lote sin mostrar datos personales.*
 
-- **Pie del alumnado:** Pesamos y observamos  que  la pesada se realiza correctamente.
-- **Autoría y modalidad:** Propia, compartida con el grupo. 
+- **Pie del alumnado:** Balanza mostrando la masa de BHI pesada. Pesamos y observamos  que  la pesada se realiza correctamente.
+- **Autoría y modalidad:**  Compartida con el grupo. 
 
 ### Imagen 2 — Disolución del lote de 50 mL
 
@@ -176,8 +176,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 2. Preparación del BHI con agua destilada; indica cómo se midió el volumen y el aspecto de la disolución.*
 
-- **Pie del alumnado:**  Disolvemos el polvo en agua, calentando ligeramente hasta homogenizar.
-- **Autoría y modalidad:** Propia, compartida con el grupo.
+- **Pie del alumnado:**  BHI reconstituido con agua destilada medida según la ficha. Disolvemos el polvo en agua, calentando ligeramente hasta homogenizar.
+- **Autoría y modalidad:** Compartida con el grupo.
 
 ### Imagen 3 — Dispensación de 8 mL y seis tubos identificados
 
@@ -187,8 +187,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 3. Medida de una alícuota y conjunto de seis tubos antes del autoclave; indica el volumen dispensado.*
 
-- **Pie del alumnado:** Distribuimos 8 ml en cada tubo de ensayo de la disolución homogenizada.
-- **Autoría y modalidad:** Propia y compartida con el grupo.
+- **Pie del alumnado:**  Seis tubos numerados del 1-6 con 8mL de BHI cada uno.   Distribuimos 8 ml en cada tubo de ensayo de la disolución homogenizada.
+- **Autoría y modalidad:** Compartida con el grupo.
 
 ### Imagen 4 — Acondicionamiento y registro del ciclo
 
@@ -198,8 +198,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 4. Soporte, cierres o registro del ciclo autorizado; identifica si realizaste u observaste esta fase.*
 
-- **Pie del alumnado:** Esterilización en autoclave a 121ªC durante 20 minutos.
-- **Autoría y modalidad:** Propia y compartida con el grupo.
+- **Pie del alumnado:** Tubos verticales en gradilla/cestillo autoclave con cierres no herméticos. Esterilización en autoclave a 121ªC durante 20 minutos.
+- **Autoría y modalidad:** Compartida con el grupo.
 
 ### Imagen 5 — Caldo BHI final y estado de control
 
@@ -209,8 +209,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 *Figura 5. Tubos de BHI tras el enfriamiento; describe aspecto, integridad y controles realizados o pendientes.*
 
-- **Pie del alumnado:** Almacenamiento, una vez enfriado se conserva en refrigeración de 4ºC.
-- **Autoría y modalidad:** Propia y compartida con el grupo. 
+- **Pie del alumnado:** Tubos enfriados con BHI íntegros y etiquetados. Almacenamiento, una vez enfriado se conserva en refrigeración de 4ºC.
+- **Autoría y modalidad:** Compartida con el grupo. 
 
 Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imágenes para documentar una fase no realizada. Sube cada archivo a la ruta indicada y comprueba la vista previa.
 
@@ -218,7 +218,7 @@ Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imág
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  “No se detectaron incidencias” | |
+|  No se detectaron incidencias. | |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -262,9 +262,9 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P07` |
 | Fecha | 07/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | PAREJA/Alison |
+| Agrupamiento | PAREJA/Allison |
 | Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
-| Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
+| Dispensación y esterilización | Seis tubos: volumen dispensado 8mL |
 | Componentes, lotes y caducidades relevantes | [Completa] |
 | Controles |  apartado 9.1 |
 | Resultado |  apartado 9 |
