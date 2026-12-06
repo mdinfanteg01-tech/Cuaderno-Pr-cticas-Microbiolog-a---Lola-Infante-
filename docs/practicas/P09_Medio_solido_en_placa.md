@@ -1,7 +1,3 @@
-
-
----
----
 title: "P09 — Elaboración de medio de cultivo sólido en placa"
 practice_id: P09
 unit: "UD3 — Bacteriología: técnicas de cultivo, aislamiento y recuento"
@@ -129,14 +125,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Vidrio de reloj, espátula, probeta, varilla y material de dispensación realmente utilizado] |
-| Equipos | [Balanza, placa calefactora/agitación, autoclave y zona autorizada realmente utilizados; «No aplica» si procede] |
-| Reactivos/materiales | [Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas y EPI realmente utilizados] |
+| Instrumental | Vidrio de reloj, espátula, probeta, varilla de vidrio y material de dispensación (etiquetas, rotulador) guantes termicos.|
+| Equipos | Balanza, placa calefactora/agitación, autoclave y zona autorizada realmente utilizada entorno de la llama del mechero Bunsent. |
+| Reactivos/materiales | Agar nutritivo en polvo, agua destilada previamente calentada, botella autoclave con tapón (recipiente autoclavable), seis placas estériles, etiquetas y EPI.|
 
 | Residuo previsto | Tipo |
 |---|---|
-|  | Urbanos o asimilables a los urbanos.|
-
+|Restos de polvo y papel y guantes desechables   |                Urbanos o asimilables a los urbanos.|
+ Vidrio roto (sí hubiera)                                         Punzocotantes.
+ Placas descartadas o con contaminación visible, restos de medio. Biologicos o infecciosos
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -145,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-|El agar nutritivo indica 23gr por Litro.    23*0,125/1000= 2,875gr. Masa en gramos de Agar nutritivo para hacer la disolución en 0,125ml de agua | Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis. |
-| Configuración de equipos (si procede) |  Balanza Nahita, calentamiento con microondas agitación y autoclave a 121º en 20 minutos; anota solo parámetros reales y el ciclo autorizado. No uses valores del protocolo adjunto sin confirmación local.] |
-| Características del producto o resultado final |  Volumen preparado  125 mL,  seis placas obtenidas, aspecto, gelificación, identificación, origen de datos y controles pendientes.] |
+|El agar nutritivo indica 23gr por Litro.    23x0,125/1000= 2,875gr. Masa en gramos de Agar nutritivo para hacer la disolución en 0,125ml de agua | Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis. |
+| Configuración de equipos (si procede) |  Balanza Nahita, calentamiento con microondas agitación y autoclave a 121º en 20 minutos. |
+| Características del producto o resultado final |  Volumen preparado  125 mL,  seis placas obtenidas, aspecto, gelificación, identificación, origen de datos y controles pendientes. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -158,59 +155,62 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 ![Pesada y transferencia del medio desecado](../assets/<img width="1200" height="1600" alt="P09 pesada o preparación de componentes01" src="https://github.com/user-attachments/assets/0fd5bb4e-047b-47e7-964f-44b521ac6b74" /><img width="1200" height="1600" alt="P09 pesada o preparación de componentes 01" src="https://github.com/user-attachments/assets/0476a6d3-6298-41b8-a198-fd7e9bf525c7" />
 
 
-- **Pie de foto:** [Qué se observa: lectura de balanza, Agar nutritivo en polvo, vidrio de reloj o transferencia al recipiente]
-- **Dato de trazabilidad o calidad que demuestra:** [Completa]
-- **Autoría y origen:** [Propia / compartida con tu equipo / material docente autorizado]
+- **Pie de foto:** Lectura de balanza, Agar nutritivo en polvo, vidrio de reloj, antes de transferencia al recipiente.
+- **Dato de trazabilidad o calidad que demuestra:** Masa pesada coincidente con el cálculo (g/L x 0,125L) y envase visible con el lote del fabricante.
+- **Autoría y origen:** Compartida con tu equipo / material docente autorizado
 
 ### Imagen 2 — Calentamiento del medio tras la mezcla
 
 ![Calentamiento del medio tras la mezcla](../assets/P09<img width="1200" height="1600" alt="P09 calentamiento del medio tras la mezcla 02" src="https://github.com/user-attachments/assets/d7414917-5898-434e-97bb-49b81cd134e6" />
 
-- **Pie de foto:** [Recipiente con el medio mezclado durante el calentamiento hasta ebullición]
-- **Control o decisión técnica que demuestra:** [Disolución del agar y desaparición de grumos; indica el equipo utilizado]
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
+- **Pie de foto:** Recipiente con el medio mezclado sobre la placa calefactora con agitación, calentándose hasta ebullición.
+- **Control o decisión técnica que demuestra:** Disolución del agar y desaparición de grumos antes de autoclavar. Equipo utilizado microhondas.
+- **Autoría y origen:** Ejecución propia. 
 
 ### Imagen 3 — Recipiente dentro del autoclave
 
 ![Botella o matraz con el medio en el interior del autoclave](../assets/<img width="1600" height="1200" alt="P09 recipiente en el autoclave 03" src="https://github.com/user-attachments/assets/6d305405-85f1-44a0-9746-f241d6b4da6a" />)
 
-- **Pie de foto:** [Botella o matraz autoclavable con el medio, colocado dentro del autoclave antes del ciclo]
-- **Dato de trazabilidad o seguridad que demuestra:** [Identificación del recipiente y acondicionamiento para esterilización; no fotografíes el equipo abierto durante el ciclo]
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
+- **Pie de foto:** Botella autoclavable con el medio, con la rosca aflojada media vuelta, colocada dentro del autoclave antes del ciclo.
+- **Dato de trazabilidad o seguridad que demuestra:** Recipiente identificado y acondicionamiento para esterilización. Foto tomada antes del ciclo.
+- **Autoría y origen:** Ejecución propia.
 
 ### Imagen 4 — Dispensación aséptica en placas
 
 ![Incorporación aséptica del medio esterilizado a las placas](../assets/<img width="900" height="1600" alt=<img width="900" height="1600" alt="P09 dispensación asepticas en placas 04 " src="https://github.com/user-attachments/assets/23d73f19-de49-474f-bc87-2cd75f4abd7e" />en placas 04" src="https://github.com/user-attachments/assets/f888d2ca-ee50-42d4-8107-0a0b44d4b604" />)
 
-- **Pie de foto:** [La imagen debe mostrar cómo se incorpora a las placas el medio tras su esterilización, de manera aséptica]
-- **Zona autorizada y control aplicado:** [Cabina de seguridad biológica o entorno de la llama; explica la técnica aséptica observada]
-- **Autoría y origen:** [Ejecución propia / demostración docente / registro docente; especifica]
+- **Pie de foto:**  Incorporación del medio a las placas de Petri  unos 20-25mL tras su esterilización, de manera aséptica]
+- **Zona autorizada y control aplicado:**  Entorno de la llama; técnica aséptica: tapa levantada lo mínimo, sin tocar superficies internas, puestas las seis placas una encima de la otra, todas juntas.
+- **Autoría y origen:** Ejecución propia / demostración docente. 
 
 ### Imagen 5 — Placas finales etiquetadas o control de calidad
 
 ![Placas finales etiquetadas o control de calidad](../assets<img width="1200" height="1600" alt="<img width="1200" height="1600" alt="p09Placas finalmente etiquetadas o control de calidad05" src="https://github.com/user-attachments/assets/49793799-d8af-46dc-9264-4c2ef2781b65" /> o control de calidad05" src="https://github.com/user-attachments/assets/2723104e-d4f7-4fb6-9b90-c39fa82b8ff3" />)
 
-- **Pie de foto:** [Aspecto, grosor, rotulado o control de las placas]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita tu conclusión]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:**  Placas solidificadas, con superficie uniforme y grosor de unos 3-4 mm, rotuladas con medio, fecha y grupo.
+- **Relación con el resultado principal:** Medio dispensado y gelificado correctamente, controlando su esterilización.
+- **Autoría y origen: Propia.
+  
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-|  “No se detectaron incidencias”| [Completa] | [Completa] | [Sí / No; explica] |
+|  No se detectaron incidencias.|  |  |  No. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta si las placas obtenidas cumplen los criterios de fórmula, gelificación, homogeneidad, dispensación, identificación y control previstos. Explica qué evidencia sostiene esa valoración, qué resultado debe mantenerse pendiente hasta completar el control de esterilidad y por qué una placa aparentemente correcta no garantiza por sí sola su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+Las placas obtenidas cumplen los criterios de formula, gelificación, homogeneidad, dispensación e identificación previstos< si: la masa pesada coincide con la calculada con la dosificación del fabricante (sin modificar componentes ni ajustar el pH, que ya viene corregido en el producto comercial); el medio quedó homogéneo, sin grumos ni precipitados, y gelificó de forma uniforme con un grosor de 3-4 mm; el vertido se hizo de forma aséptica entre 45º y 50ºC aproxiadamente; y las placas estan rotuladas con medio, fecha y responsable. La evidencia que sostiene esta valoración son el registro de cálculo y pesada (apartado 9.1), el registro de lote y caducidad, el aspecto de las placas (imágenes 4 y 5) y el registro del ciclo del ciclo de autoclave. 
+Debe mantenerse pendiente la esterilidad: solo se confirma tras el control de esterilidad (incubación de placas sin sembrar según el PNT local) y con las condiciones de conservación documentadas (4-7ºC, boca abajo y embolsadas). Una placa con buen aspecto no garantiza su aptitud para su uso posterior: la contaminación puede no ser visible al principio, el autoclave puede no haber alcanzado el ciclo validado, y un vertido o una conservación incorrectos pueden alterar el medio, por ejemplo por pérdida de agua o contaminación posterior.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento y el medio obtenido permiten considerar alcanzado el objetivo de preparar 125 mL de Agar nutritivo en placa? Justifica tu valoración relacionándola con el resultado y señala cualquier limitación que condicione su uso.
 
-[Escribe aquí tu conclusión.]
+El objetivo de preparar 125mL de Agar nutritivo en placa se considera alcanzado en cuanto a procedimiento: se calculó la masa según la dosificación del fabricante, se disolvió asépticamente en  seis placas, con registro de lote caducidad y condiciones. La valoración final como medio apto para la siembra queda condicionada al control de esterilidad y a la conservación correcta. 
+Limitaciones: el resultado depende de la dosis y del ciclo de autoclave reales del fabricante y del PNT local, que no se han sustituido por valores del protocolo histórico, y la calidad visual no sustituye al control microbiológico.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -218,36 +218,36 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión sobre la fórmula, el agente gelificante o la dispensación consideras más crítica para obtener placas de calidad y cómo comprobaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+ La decisión mas critica es aplicar la dosificación correcta del fabricante y disolver por completo el agar (agente gelificante) antes de autoclavar, porque de ello dependen la gelificación y la consistencia de la placa. Lo comprobé verificando el cálculo (g/>L x 0,125L) y la unidad, anotando la masa pesada y observando un medio homogéneo, sin grumos, al terminar el calentamiento (imágenes 1y2). La dispensación también es critica: verter a 45-50ºC y en zona aséptica evita tanto la contaminación como la condensación.
 
 2. **Interpretación:** ¿Cómo interpretas la presencia de condensación excesiva en la tapa de las placas tras su solidificación, y qué impacto negativo puede tener en el momento de realizar una siembra por extensión o estría?
 
-   [Respuesta del alumnado]
+   La condensación excesiva indica que el medio se vertió demasiado caliente o que la placa se tapo antes de enfriarse. Las gotas puedn caer sobre la superficie del agar y hacer que el inoculo se extienda de forma irregular, con colonias confluyentes o dispersas y no aisladas, lo que dificulta la siembra por extensión o estría y el recuento. Además, la humedad favorece la contaminación y el arrastre de colonias. Se evita enfriando a 45-50ºC antes de verter, dejando solidificar con la tapa entreabierta en zona aséptica y almacenando las placas boca abajo.
 
 3. **Conclusiones:** ¿Qué datos mínimos de trazabilidad deben figurar obligatoriamente en el etiquetado de cada placa (o paquete de placas) para garantizar su correcta identificación y control de calidad a largo plazo?
 
-   [Respuesta del alumnado]
+   Como mínimo: nombre del medio (Agar nutritivo), fecha de elaboración,  grupo responsable, y lote del polvo o código de lote interno que permita enlazar con el registro de fabricante, lote y caducidad. También es útil indicar la fecha de caducidad de las placas y el resultado del control de esterilidad. Así se puede identificar y rastrear la placa a largo plazo.
 
 4. **Aprendizaje y transferencia:** ¿De qué manera la destreza adquirida en el manejo estéril durante el vertido de placas influirá en la precisión de tus futuras técnicas de inoculación y siembra?
 
-   [Respuesta del alumnado]
+   Practicar el vertido aséptico (tapa levantada lo justo, sin tocar superficies internas, trabajo en cabina o junto a la llama) mejora el manejo estéril necesario en la inoculación y la siembra, reduce el riesgo de contaminar muestras y cultivos y aumenta la fiabilidad de los resultados y la reproducibilidad de las técnicas de aislamiento y recuento.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P09` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 14/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
-| Medio, fórmula, volumen y número de placas | [Agar nutritivo comercial; fabricante/dosis según etiqueta; 125 mL objetivo; número real de placas] |
-| Componentes, lotes y caducidades relevantes | [Producto en polvo, fabricante, lote, caducidad y dosis consultada] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y conservación | [Según PNT local; completa modalidad y ubicación, sin inferir condiciones] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja/Allison |
+| Medio, fórmula, volumen y número de placas | Agar nutritivo comercial; fabricante/dosis según etiqueta; 125 mL objetivo; número real de placas|
+| Componentes, lotes y caducidades relevantes | Producto en polvo, Agar nutritivo. |
+| Controles |  apartado 9.1] |
+| Resultado |  apartado 9 |
+| Interpretación |  apartado 12 |
+| Incidencias y acciones correctoras | apartado 11 |
+| Ruta de residuos y conservación | Según PNT local;  apartado 8.1 |
+| Estado de entrega |  pendiente de revisión / entregado / corregido] |
 
 ---
 
