@@ -1,5 +1,3 @@
-
-
 title: "P04 — Tinción de Gram"
 practice_id: P04
 unit: "UD2 — Bacteriología: técnicas de tinción y observación"
@@ -92,7 +90,6 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 - Imagen o esquema suficiente para apoyar la clasificación, con pie de foto técnico y origen declarado.
 
 ---
-
 # Tu cuaderno de prácticas
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
@@ -190,7 +187,8 @@ g)
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
-**Archivo previsto:** `../assets/P04/campo_microscopico<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 14 16 31 (1)" src="https://github.com/user-attachments/assets/a7eb3f2b-a700-4be8-a109-47d8adc5c65c" />
+**Archivo previsto:** `../assets/<img width="1200" height="1600" alt="WhatsApp Image 2026-12-06 at 11 04 17" src="https://github.com/user-attachments/assets/7ccf99eb-fbb8-4dad-ad1a-05f56c28dc3f" />
+o<img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 14 16 31 (1)" src="https://github.com/user-attachments/assets/a7eb3f2b-a700-4be8-a109-47d8adc5c65c" />
 _100x_06.jpg`
 
 ![Campo microscópico de la preparación teñida a 100x](../assets
