@@ -34,7 +34,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Rol desempeñado | Técnico LCB |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
 | Cultivo previo y colonia asignada | Pseudomonas|
-| Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
+| Códigos de los tubos A, B y C | sin datos sensibles|
 
 ---
 
@@ -61,9 +61,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
-
----
+> Mi objetivo técnico en esta práctica es realizar las tres siembras(estría, picadura y picadura con estria) de forma aseptica y trazable, con trayectorias limpias y diferenciables.
 
 ## 4. Recursos, seguridad y autorización
 
@@ -113,8 +111,6 @@ Antes de realizar o revisar la actividad, responde:
 En el Tubo A, Agar inclinado estría, zona de crecimiento sobre la superficie del pico de flauta, espero observar bacterias siguiendo el trazo en zig-zag.
 En el Tubo B, Agar recto en picadura, zona de crecimiento estrictamente a la linea recta de punción. Espero ver las bacterias en a linea.
 En el Tubo C, Agar inclinado en picadura y estría, zona de crecimiento en la linea y en la superficie de pico de flauta. Espero ver bacterias en los dos sitios. 
-
----
 
 ## 6. Flujo de trabajo y criterios de calidad
 
@@ -189,14 +185,14 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo C | Picadura seguida de estría |
 | Cultivo previo y colonia asignada | Pseudomonas |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
-| Controles o comparación docente | [Indica control previsto o «No aplica»] |
-| Límite de lectura indicado para la sesión | Entre 18 o 24 horas. |
+| Controles o comparación docente | No aplica, comparación entre A, B, y C sembrados con la misma colonia. |
+| Límite de lectura indicado para la sesión | Entre 18 o 24 horas. Solo descripción del crecimiento; sin identificar ni atribuir propiedades.|
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-El mantenernos en un espacio desinfectado por el mechero Bunsen cuando realizamos la siembra. Para que no se produzca contaminación cruzada en los cultivos.
+El mantenernos en un espacio desinfectado por el mechero Bunsen cuando realizamos la siembra. Para que no se produzca contaminación cruzada en los cultivos. La manipulación aséptica según el PNT-010 (apertura y cierre de tubos, control del instrumental), porque evita aerosoles, pinchazos y contaminaciones, y protege tanto a la persona como a la validez del cultivo.
 
 ---
 
@@ -214,7 +210,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Residuo previsto | Tipo |
 |---|---|
-|Urbanos o asimilables a los urbanos y Biológicos o infecciosos se gestionan separándolos según la normativa. 
+| Guantes y papel sin contacto con material biológico.       Urbanos o asimilables a los urbanos                                            Guantes y papel con contacto con material biológico.       Biológicos o infecciosos se gestionan separándolos según la normativa. 
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -224,9 +220,9 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
-| Configuración de equipos (si procede) | [Indica el e |
-| Características del producto o resultado final | [Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Indica controles y limitaciones.] |
+| Cálculos (si procede) | No aplica. |
+| Configuración de equipos  |No aplica |
+| Características del producto o resultado final | Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Sin controles específicos, la descripción se limita a ubicación, extensión y continuidad.|
 
 ## 10. Evidencias visuales
 
@@ -238,48 +234,48 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 <img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/959a640f-1f6c-4e74-a8a1-79ccec4fb5c1" />
 ignada, sin datos sensible]<br>
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:**  Cultivo previo con la colonia.
+**Autoría y procedencia:** Propia. 
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/877079a5-823c-4079-8ca5-bf513197c6af" />
  la<img width="1536" height="2040" alt="image" src="https://github.com/user-att />
  realización de la estría en el agar inclinado.]<br>
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Estría en zig-zag ascendente sobre la superficie inclinada Tubo A  
+ ** Autorizada ** Propia.
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de la rea<img width="<img width="1536" height="2040" alt="image" src="https://github.com/user-attachments/assets/2a436418-7d71-47a8-b222-2cddbfbd7ce4" />
 536" height="2040" alt="image" src="https://github.com/user-attachments/assets/65e25d43-667e-4e29-b7be-337e06b02505" />
 lización de la picadura en el medio sólido recto.]<br>
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Canal de picadura recto y centrado en el Tubo B   <br>
+**Autoría y procedencia:** Propia. 
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 <img width="1536" height="2040" alt="image" src="https://<img width="2040" height="1377" alt="image" src="https://github.com/user-attachments/assets/94123ae7-dd02-445e-971f-02d0b5dacddb" />
 github.com/user-attachments/assets/8/>
 [Uploading image.png…]()
 o.]<br>
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Picadura profunda y estría superficial Tubo C  <br>
+**Autoría y procedencia:** Propia. 
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo A tras la incubación indicada.]<br>
+**Evidencia:** Tubo A tras la incubación indicad.          <br>
 **Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo B tras la incubación indicada.]<br>
+**Evidencia:**  Tubo B tras la incubación indicada.       ]<br>
 **Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo C tras la incubación indicada.]<br>
+**Evidencia:**   Tubo C tras la incubación indicada.             <br>
 **Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
 **Qué demuestra y qué no permite concluir:** [Escribe aquí]
 
@@ -291,7 +287,7 @@ o.]<br>
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| No se registraron incidencias | Se mantuvieron las condiciones de asepsia para evitar riesgos.| | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | Se mantuvieron las condiciones de asepsia para evitar riesgos.| |  No aplica] | No aplica |
 
 ---
 
@@ -309,18 +305,19 @@ La evaluación comparativa de los tres sistemas de siembra permite caracterizar 
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
----
+Los tres tubos proceden de la misma colonia y no muestran crecimiento. Esperando ver un crecimiento coherente con la trayectoria de la siembra: en A a lo largo de la estría superficial, en B a lo largo del canal de picadura, en C en dos zonas diferenciadas (canal profundo y estría superficial), fue una decepción no poder ver el crecimiento de las colonias.
 
 ## 13. Conclusión
-Mientras que la siembra en pico de flauta favorece la propagación aerobia y el estudio morfologico, la punción profunda permite evaluar la movilidad y los requerimientos de oxigeno, y la tecnica combinada posibilita en analisis simultaneo de rutas metabolicas aerobicas y anaerobicas en un mismo medio diferencial. Asimismo, el cumplimiento estricto de los tiempos óptimos de incubación y lectura, junto con la correcta getión y esterilización previa de los residuos biologicos, garantiza tanto la fiabilidad diagnostica de los resultados como la bioseguridad en el laboratorio. 
+
+Mientras que la siembra en pico de flauta favorece la propagación aerobia y el estudio morfologico, la punción profunda permite evaluar la movilidad y los requerimientos de oxigeno, y la tecnica combinada posibilita en analisis simultaneo de rutas metabolicas aerobicas y anaerobicas en un mismo medio diferencial. 
+Asimismo, el cumplimiento estricto de los tiempos óptimos de incubación y lectura, junto con la correcta gestión y esterilización previa de los residuos biologicos, garantiza tanto la fiabilidad diagnostica de los resultados como la bioseguridad en el laboratorio. 
+Después de todo esto entendemos que el que no hayan crecido las colonias puede deberse a un fallo técnico al cargar muy poco material o podría ser que la colonia de origen era vieja o poco viable.
 
 ### [ALUMNADO · RELLENABLE]
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
-
----
+No se pudo alcanzar el objetivo.
 
 ## 14. Reflexión profesional
 
@@ -328,21 +325,19 @@ Mientras que la siembra en pico de flauta favorece la propagación aerobia y el 
 
 **1. Procedimiento — Integridad de la trayectoria.** Durante la picadura en el tubo B y la zona profunda del tubo C, ¿por qué se debe retirar el hilo exactamente por el mismo canal de entrada, sin perforar el vidrio del fondo ni realizar movimientos laterales?
 
-   [Respuesta]
+   El canal es el registro del inoculo. Retirar el hijo por el mismo trayecto deja una linea única y legible; los movimientos laterales ensanchan o desvían el canal y se confunden con crecimiento difuso. Tocar el fondo puede romper el vidrio (riesgo de corte y exposición biológica) y desgarra el agar.
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+   Al proceder de la misma colonia, una discrepancia no se interpreta como propiedad del microorganismo. Primero se buscan causas técnicas (poco inóculo, asa o hilo demasiado calientes, estría que no tocó el agar, estado del medio, cierre del tapón, incubación distinta), se registra como incidencia y se consulta al docente. Si es posible, se repite la siembra.
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+   Mis tubos muestran una estría continua sin rayar el agar (A), un canal único, centrado y recto que no llega al fondo(B) y en C, la picadura profunda seguida de una estría superficial sin repetir la entrada en profundidad. Era la primera vez salió bastante bien pero no puedo decir que tenga dominio de la tecnica.
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
-
----
+   En TSI o KIA la lectura depende de dos zonas, la profunda (poco oxígeno) y la superficial inclinada (aerobia). Si la picadura y la estría son correctas y reproducibles, el color y las burbujas o grietas reflejan la bioquímica del microorganismo y no un error de siembra, lo que reduce falsos positivos o negativos. Aun así, la lectura exige el medio apropiado, controles y el tiempo de lectura indicado.
 
 ## 15. Trazabilidad y entrega
 
@@ -355,11 +350,10 @@ Mientras que la siembra en pico de flauta favorece la propagación aerobia y el 
 | Enlace o ubicación de las evidencias | [Escribe aquí] |
 | Modalidad declarada | Ejecución real supervisada |
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Control o referencia utilizada | Comparación entre tubos A, B y C; sin control específico. |
+| Ruta de residuos o cierre de actividad | Contenedor de residuos biológicos o infecciosos y contenedor de residuos urbanos, según el centro. |
+| Autoevaluación | Necesito revisión |
 
----
 
 ## 16. Fuentes técnicas y documentales
 
