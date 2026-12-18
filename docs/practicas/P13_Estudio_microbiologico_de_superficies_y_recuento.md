@@ -1,6 +1,3 @@
-
----
----
 title: "P13 — Estudio microbiológico de superficies y recuento de mesófilos aerobios"
 practice_id: P13
 unit: "UD3 — Bacteriología: técnicas de cultivo, aislamiento y recuento"
@@ -174,7 +171,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ### Imagen 3 — Placas cerradas, identificadas y selladas
 
-![Placas cerradas, identificadas y selladas con Parafilm](../assets/P13/placas_selladas_identificadas_03.jpg)
+![Placas cerradas, identificadas y selladas con Parafilm](../asset<img width="1204" height="1600" alt="image" src="https://github.com/user-attachments/assets/62cf2528-d784-4164-9405-5c0aee42ae3f" />
+s/P13/placas_selladas_identificadas_03.jpg)
 
 - **Pie de foto:** [Identificación y sellado de las placas antes de la incubación]
 - **Dato de trazabilidad o seguridad que demuestra:** [Completa]
@@ -253,7 +251,7 @@ En un hospital estos estudios son especialmente útiles en quirófanos, UCI, far
 | Resultado | 7UFC/placa. Ver apartado 9.1 |
 | Interpretación | Ver apartado 12 |
 | Incidencias y acciones correctoras | Ver apartado 11 |
-| Ruta de residuos y estado final de las placas | [Completa] |
+| Ruta de residuos y estado final de las placas | Placa RODAC/ residuo biológico o infeccioso. |
 | Estado de entrega |  pendiente de revisión / entregado / corregido]|
 
 ## 16. Fuentes técnicas y documentales
