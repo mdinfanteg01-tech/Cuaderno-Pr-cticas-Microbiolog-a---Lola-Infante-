@@ -131,15 +131,15 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
 
 | Elemento | Listado del alumnado |
-|---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+|||
+| Instrumentos |Papel vegetal, rotulador permanente, vaso de precipitados, matraz Erlenmeyer, probeta o pipeta para medir agua destilada, varilla agitador, guantes térmicos.|
+| Equipos | Autoclave, estufa-incubadora regulada a 36º |
+| Reactivos/materiales | Agar nutritivo, agua destilada, placas RODAC de contacto de 55 mm (con cuadricula de 1cm^2), Desinfectante de superficie.|
 
 | Residuo previsto | Tipo |
-|---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+|Placa RODAC cultivadas con agar y colonias|Biologico o infecciosos|
+|Guantes y papel utilizado en la desinfección de la zona muestrada | [Urbanos o asimilables a los urbanos  |
+ 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -149,8 +149,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) |Colonias contadas 7UFC/placa. Operación  7/25= 0,28 UFC/cm^2 en una placa. |
-| Configuración de equipos (si procede) | [Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
-| Características del producto o resultado final | [Para cada placa: 25 cm^2 superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
+| Configuración de equipos (si procede) | Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación 36º y tiempo 48h. |
+| Características del producto o resultado final | Para cada placa: 25 cm^2 superficie , a las 48 h aparición de 7 puntos compatibles con  colonias bacterianas, resultado en 0,28 UFC/placa y UFC/cm². Comparación con los valores de referencia: aplicando de forma orientativa el limite mas similar para zonas no críticas/áreas circundantes (ISO 8 - Grado D: menor 50 UFC/cm^2) o incluso el de otras superficies (ISO 7 - Grado C: menor 25 UFC/placa, quedaría por encima; pero un aseo no corresponde a una zona de trabajo esteril).          |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -200,19 +200,25 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Después de 48h las colonias son puntos muy pequeños | Presencia de  microorganismos de crecimiento lento/exigente, anaerobios o no cultivables en Agar nutritivo; o transferencia deficiente por estar la suciedad muy seca. | Se reincubó protocolo 24h adicionales según protocolo. Para futuras tomas en superficies sucias o irregulares, asegurar contacto firme y uniforme (o completar con hisopo según ISO18593) | Sí, el recuento bajo no refleja la carga total de suciedad ni descarta otros microorganismos no recuperables en estas condiciones.  |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Consideras que la superficie estudiada está limpia? Razónalo comparando tu resultado con el valor de referencia del grado que le corresponde. Si muestreaste antes y después de la limpieza, o varias superficies, explica las diferencias encontradas y su posible causa, y qué factores de la toma o de la lectura pueden haber influido en el recuento.
 
-[Escribe aquí tu interpretación técnica.]
+No puede considerarse que la superficie esté limpia, a pesar de que el resultado cuantitativo obtenido, (7ufc/PLACA, EQUIVALENTES A 0,28 ufc/CM^2) queda por debajo de los limites recomendados para ISO 8 - Grado D (menor 50 UFC/placa; menor 2 UFC/cm^2) y ISO 7 - Grado C
+(menor25 UFC/placa; 1 UFC/cm^2).
+La contradicción entre la suciedad macroscópica evidente (capa marrón abundante en la tapa del inodoro) y el recuento bajo de mesófilos aerobios es muy relevante desde el punto de vista técnico y se explica por varios factores:
+1. Limitación del método y del medio:
+   El agar nutritivo incubado a 36ºC en aerobiosis solo recupera una fracción de la flora (mesófilos aerobios no exigentes). No detecta bacterias anaerobias estrictas, patógenos exigentes, hongos/levaduras de crecimiento más lento, esporas ni virus (muy frecuentes en sanitorios).
+2. Condiciones de la superficie y la toma: una capa de suciedad seca o incrustada se transfiere peor al agar sólido de una placa de contacto que una superficie lisa y ligeramente húmeda; además pueden haber quedado restos químicos de desinfectantes anteriores que inhiban el crecimiento en placa (y el agar nutritivo no contiene neutralizantes).
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento realizado y el resultado obtenido permiten considerar alcanzado el objetivo de cuantificar la contaminación de la superficie y valorar su estado de limpieza? Justifica tu valoración y señala cualquier limitación.
 
-[Escribe aquí tu conclusión.]
+El procedimiento se ha ejecutado correctamente en cuanto a técnica de muestreo por contacto, sellado, incubación, en dos tiempos (24h y 48h) y expresión del resultadoen UFC/placa y UFC/cm^2, cumpliendo el objetivo operativo de la práctica.
+Sin embargo, el resultado demuestra una limitación clave del control microbiológico ambiental: un recuento bajo en placas RODAC con Agar nutritivo no garantiza la limpieza ni la ausencia de riesgo biológico, especialmente cuando la inspección visual evidencia suciedad manifiesta. En entornos reales, la valoración debe combinar inspección visual, protocolos de limpieza y desinfección validados y, cuando proceda, métodos de muestreo complementaarios.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -220,19 +226,19 @@ Responde de forma razonada a las cuatro preguntas.
 
 **1. Procedimiento:** ¿Por qué la placa RODAC debe llenarse hasta formar una superficie convexa y por qué se presiona levemente, sin deslizarla, durante la toma?
 
-[Respuesta del alumnado]
+La placa RODAC debe llenarse formando una superficie convexa que sobresalga del borde para que el agar pueda contactar directamente y de manera uniforme con la superficie plana que se muestrea. Se presiona levemente en línea recta y sin deslizarla para evitar arrastrar los microorganismos (lo que generaría crecimiento corrido e incontable) y para no romper el agar.
 
 **2. Interpretación:** ¿Qué significa la expresión «mesófilos aerobios»? Relaciónala con el medio y la temperatura de incubación utilizados.
 
-[Respuesta del alumnado]
+La expresión "mesófilos aerobios" se refiere a microorganismos que necesitan oxigeno para crecer (aerobios) y se desarrollan ópticamente a temperaturas moderadas próximas a la corporal (mesófilos). Por ello se emplea Agar nutritivo(un medio general no selectivo para bacterias comunes) incubado en presencia de aire a 36ªC. 
 
 **3. Conclusiones:** ¿Por qué un recuento inferior al valor de referencia no demuestra que la superficie esté libre de microorganismos?
 
-[Respuesta del alumnado]
+Un recuento inferior al valor de referencia no demuestra ausencia de microorganismos porque solo mide la fracción de células viables capaces de crecer en ese medio, atmosfera, temperatura y tiempo concretos (48h) en un área limitada de 25cm^2. Quedan fuera virus esporas, anaerobios, microorganismos exigentes o dañados/viables no cultivables, y el resto de la superficie no muestreada. Además, los valores de referencia de la tabla proceden de salas limpias clasificadas (GMP/UE), por lo que en otras zonas son meramente orientativos.
 
 **4. Aprendizaje y transferencia:** ¿En qué zonas de un hospital sería útil realizar estudios de superficies y qué decisiones podrían tomarse a partir de sus resultados?
 
-[Respuesta del alumnado]
+En un hospital estos estudios son especialmente útiles en quirófanos, UCI, farmacia hospitalaria (preparación de estériles), unidades de hemodiálisis y zonas críticas de alto contacto. A partir de los resultados pueden tomarse decisiones como evaluar y corregir protocolos de limpieza y desinfección, cambiar de desinfectante, reentrenar al personal, aumentar la frecuencia de muestreo o investigar posibles brotes nosocomiales.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -241,14 +247,14 @@ Responde de forma razonada a las cuatro preguntas.
 | Identificador de práctica | `P13` |
 | Fecha de toma / lectura | [Completa] |
 | UD / RA / CE | `UD3 / RA04 / CE04.a, CE04.b, CE04.c, CE04.e, CE04.f` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Superficies, momento de la toma y número de placas | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
+| Agrupamiento | Individual |
+| Superficies, momento de la toma y número de placas |Tapa del inodoro del aseo de chicos, levantada, suciedad marrón abundante pero seca. Nº de placas: 1 |
+| Controles | Para la lectura siempre la tapa cerrada. |
+| Resultado | 7UFC/placa. Ver apartado 9.1 |
+| Interpretación | Ver apartado 12 |
+| Incidencias y acciones correctoras | Ver apartado 11 |
 | Ruta de residuos y estado final de las placas | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega |  pendiente de revisión / entregado / corregido]|
 
 ## 16. Fuentes técnicas y documentales
 
