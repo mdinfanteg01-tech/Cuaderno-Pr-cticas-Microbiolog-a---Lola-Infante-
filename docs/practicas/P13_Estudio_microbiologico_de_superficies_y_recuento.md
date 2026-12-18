@@ -115,14 +115,14 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de la toma de muestras:** [dd/mm/aaaa]
-- **Fecha de la lectura final:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo de trabajo, si procede:** [Indica los nombres o escribe «Trabajo individual»]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio docente; describe cualquier fase que no hayas realizado personalmente]
-- **Superficies muestreadas y momento de la toma:** [Indica cada superficie y si la toma fue antes o después de la limpieza]
+- **Nombre y apellidos:** Lola Infante Garcia
+- **Fecha de la toma de muestras:** 16/12/2026
+- **Fecha de la lectura final:** 18/12/2026
+- **Grupo:** 2º LCB
+- **Pareja o equipo de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Técnico
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio docente.
+- **Superficies muestreadas y momento de la toma:** Toma del aseo de los chicos de la tapa del inodoro, estaba marrón de sucia.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -148,9 +148,9 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Para cada placa: colonias contadas (UFC/placa), operación UFC/placa ÷ 25 cm² y resultado en UFC/cm²] |
+| Cálculos (si procede) |Colonias contadas 7UFC/placa. Operación  7/25= 0,28 UFC/cm^2 en una placa. |
 | Configuración de equipos (si procede) | [Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
-| Características del producto o resultado final | [Para cada placa: superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
+| Características del producto o resultado final | [Para cada placa: 25 cm^2 superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
