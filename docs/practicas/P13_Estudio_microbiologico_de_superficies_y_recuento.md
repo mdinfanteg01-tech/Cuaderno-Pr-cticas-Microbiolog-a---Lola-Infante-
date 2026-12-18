@@ -155,7 +155,8 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 ### Imagen 1 — Placas RODAC llenas con superficie convexa
 
-![Placas RODAC llenas con superficie convexa](../assets/P13/placas_rodac_superficie_convexa_01.jpg)
+![Placas RODAC llenas con superficie convexa](../assets/P13/plac<img width="3024" height="4032" alt="WhatsApp Image 2026-12-18 at 16 09 40" src="https://github.com/user-attachments/assets/cb188f08-c3e2-4fab-8224-9afa404b6e6a" />
+as_rodac_superficie_convexa_01.jpg)
 
 - **Pie de foto:** [Qué se observa: placas llenas, superficie convexa del agar e identificación]
 - **Control de calidad que demuestra:** [Completa]
@@ -180,7 +181,11 @@ s/P13/placas_selladas_identificadas_03.jpg)
 
 ### Imagen 4 — Placas en la estufa de cultivo
 
-![Placas incubándose en la estufa de cultivo](../assets/P13/placas_en_estufa_04.jpg)
+![Placas incubándose en la estufa de cultivo](../assets/
+
+P13/placas_en_estu<img width="3840" height="5120" alt="WhatsApp Image 2026-12-18 at 16 09 24" src="https://github.com/user-attachments/assets/8f5c5ade-42a8-4c31-a650-f3a954ef0dd8" />
+fa_
+04.jpg)
 
 - **Pie de foto:** [Colocación de las placas en la estufa y temperatura de incubación]
 - **Control que demuestra:** [Completa]
